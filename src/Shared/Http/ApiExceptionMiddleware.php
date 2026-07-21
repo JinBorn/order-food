@@ -53,9 +53,12 @@ final readonly class ApiExceptionMiddleware implements MiddlewareInterface
                 ['exception' => $e],
             );
 
+            // message 永远是面向用户的友好文案，原始异常不暴露给前端；
+            // debug 模式把细节放进 data.debug 方便开发排查（前端弹窗只读 message）。
             return ApiResponse::error(
                 Status::INTERNAL_SERVER_ERROR,
-                $this->debug ? $e->getMessage() : '服务器开小差了，请稍后重试',
+                '服务器开小差了，请稍后重试',
+                $this->debug ? ['debug' => ['exception' => $e::class, 'message' => $e->getMessage()]] : null,
             );
         }
     }

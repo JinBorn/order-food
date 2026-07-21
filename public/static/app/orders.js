@@ -79,7 +79,7 @@
     template: `
       <app-header active="orders"></app-header>
       <main class="app-main orders-workspace">
-        <div class="page-heading orders-heading"><div><h1 class="page-title">大家的点餐记录</h1><p>查看同事是否已点餐，便于协调用餐，记录只增不改支持追溯</p></div><el-button type="primary" @click="goOrdering"><el-icon><Dish /></el-icon>去点餐</el-button></div>
+        <div class="page-heading orders-heading"><div><h1 class="page-title">大家的点餐记录</h1><p>查看大家的点餐情况，便于协调用餐</p></div><el-button type="primary" @click="goOrdering"><el-icon><Dish /></el-icon>去点餐</el-button></div>
 
         <section class="page-card filter-card order-filter-card">
           <div class="toolbar-filters">
@@ -94,7 +94,7 @@
         </section>
 
         <section class="page-card table-card order-table-card" v-loading="loading">
-          <div class="table-card-head"><strong>点餐记录</strong><span>共 {{ total }} 条，默认展示全部历史与全部状态</span></div>
+          <div class="table-card-head"><strong>点餐记录</strong><span>共 {{ total }} 条</span></div>
           <el-table :data="list" class="desktop-table">
             <el-table-column prop="user_name" label="人员" min-width="110" />
             <el-table-column label="分部" min-width="110"><template #default="scope">{{ branchName(scope.row.branch) }}</template></el-table-column>
@@ -104,7 +104,7 @@
             <el-table-column label="已选菜品" min-width="220" show-overflow-tooltip><template #default="scope">{{ itemNames(scope.row.items) || '-' }}</template></el-table-column>
             <el-table-column label="状态" min-width="150"><template #default="scope"><el-tag disable-transitions :type="statusType(scope.row.status)">{{ scope.row.status_name }}</el-tag></template></el-table-column>
             <el-table-column prop="updated_at" label="更新时间" width="160" />
-            <el-table-column label="操作" width="78" fixed="right"><template #default="scope"><el-button class="history-btn" text type="primary" @click="openRevisions(scope.row)">历史</el-button></template></el-table-column>
+            <el-table-column label="操作" width="96" fixed="right"><template #default="scope"><el-button size="small" type="primary" plain @click="openRevisions(scope.row)">历史</el-button></template></el-table-column>
           </el-table>
 
           <div class="mobile-cards order-mobile-cards">

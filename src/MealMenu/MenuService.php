@@ -12,6 +12,7 @@ use DateTimeImmutable;
 use DateTimeZone;
 use Throwable;
 use Yiisoft\Db\Connection\ConnectionInterface;
+use Yiisoft\Db\Exception\IntegrityException;
 
 use function array_map;
 use function json_decode;
@@ -125,15 +126,25 @@ final readonly class MenuService
             throw new NotFoundException('菜单不存在');
         }
         if (($menu['live_status'] ?? null) !== null) {
-            throw new BusinessException('操作不允许');
+            throw new BusinessException('菜单已发布，请先撤回后再删除');
         }
-        $this->menus->delete($menuId);
+        // 曾发布过的菜单留有发布快照（可能被员工订单引用），物理删除会破坏追溯链，直接拒绝。
+        if ($this->menus->latestPublication($menuId) !== null) {
+            throw new BusinessException('该菜单存在发布记录，无法删除；如需调整请编辑后重新发布');
+        }
+
+        try {
+            $this->menus->delete($menuId);
+        } catch (IntegrityException $exception) {
+            // 兜底：并发发布等场景下仍可能撞外键，转成业务提示而不是数据库错误。
+            throw new BusinessException('该菜单存在关联数据，无法删除', previous: $exception);
+        }
     }
 
-    public function publish(int $userId, bool $emergency = false, string $reason = ''): array
+    public function publish(int $menuId, int $userId, bool $emergency = false, string $reason = ''): array
     {
         if ($emergency && trim($reason) === '') {
-            throw new ValidationException('菜品类别与选餐规则不匹配');
+            throw new ValidationException('请填写紧急操作原因');
         }
         /** @var array<string,mixed> $result */
         $result = $this->db->transaction(function () use ($menuId, $userId, $emergency, $reason): array {

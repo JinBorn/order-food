@@ -336,38 +336,6 @@
         }
       }
 
-      async function emergencyPublish(menu) {
-        try {
-          const { value: reason } = await ElementPlus.ElMessageBox.prompt(
-            '请输入紧急发布原因：',
-            '紧急发布',
-            { confirmButtonText: '确认发布', cancelButtonText: '取消', inputType: 'textarea' },
-          );
-          if (!reason || !reason.trim()) return;
-          await App.http.post(`/api/meal-menus/${menu.id}/emergency-publish`, { reason: reason.trim() });
-          ElementPlus.ElMessage.success('已紧急发布');
-          load();
-        } catch (error) {
-          if (error && error.message) ElementPlus.ElMessage.error(error.message);
-        }
-      }
-
-      async function emergencyCancel(menu) {
-        try {
-          const { value: reason } = await ElementPlus.ElMessageBox.prompt(
-            '请输入紧急取消原因：',
-            '紧急取消',
-            { confirmButtonText: '确认取消', cancelButtonText: '取消', inputType: 'textarea' },
-          );
-          if (!reason || !reason.trim()) return;
-          await App.http.post(`/api/meal-menus/${menu.id}/emergency-cancel`, { reason: reason.trim() });
-          ElementPlus.ElMessage.success('已紧急取消');
-          load();
-        } catch (error) {
-          if (error && error.message) ElementPlus.ElMessage.error(error.message);
-        }
-      }
-
       function openCopy(day, meal, menu) {
         if (isPastDate(day.date)) {
           ElementPlus.ElMessage.warning('过去日期的菜单不能执行复制');
@@ -454,8 +422,6 @@
         serving,
         deleteMenu,
         withdraw,
-        emergencyPublish,
-        emergencyCancel,
         openCopy,
         confirmCopy,
         copyPreviousWeek,
@@ -527,8 +493,6 @@
                       <el-button v-if="menu.live_status !== 1" size="small" type="danger" plain @click="deleteMenu(menu)">删除</el-button>
                       <template v-if="menu.live_status === 1">
                         <el-button size="small" type="warning" plain @click="withdraw(menu)">撤回</el-button>
-                        <el-button size="small" type="danger" plain @click="emergencyPublish(menu)">紧急更新</el-button>
-                        <el-button size="small" type="danger" plain @click="emergencyCancel(menu)">紧急取消</el-button>
                       </template>
                     </div>
                   </div>

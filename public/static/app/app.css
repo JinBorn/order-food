@@ -2416,8 +2416,3 @@ button {
     animation-iteration-count: 1 !important;
   }
 }
-
-/* 点餐记录历史按钮 - 确保文字有水平内边距 */
-.history-btn {
-  padding: 0 10px !important;
-}
