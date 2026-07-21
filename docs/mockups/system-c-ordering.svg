@@ -1,0 +1,313 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff8ef"/>
+      <stop offset="0.55" stop-color="#fff3ed"/>
+      <stop offset="1" stop-color="#edf5ff"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff6b1a"/>
+      <stop offset="1" stop-color="#ef4b24"/>
+    </linearGradient>
+    <linearGradient id="deadline" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#fff4df"/>
+      <stop offset="1" stop-color="#fff7ed"/>
+    </linearGradient>
+    <linearGradient id="selected" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#effaf2"/>
+      <stop offset="1" stop-color="#e7f7ed"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#7f4b34" flood-opacity="0.13"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#7f4b34" flood-opacity="0.10"/>
+    </filter>
+    <clipPath id="mobileScreen"><rect x="1271" y="116" width="278" height="828" rx="31"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#canvas)"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+    <text x="40" y="48" fill="#33241f" font-size="26" font-weight="700">方案 C · 员工点餐</text>
+    <text x="40" y="76" fill="#927a70" font-size="14">三周视图 · 截止时间清晰提示 · 供应商与组合选菜一步完成</text>
+
+    <!-- Desktop shell -->
+    <rect x="40" y="104" width="1168" height="850" rx="26" fill="#fbf8f4" filter="url(#shadow)"/>
+    <rect x="40" y="104" width="1168" height="78" rx="26" fill="#ffffff"/>
+    <rect x="40" y="156" width="1168" height="26" fill="#ffffff"/>
+    <line x1="40" y1="182" x2="1208" y2="182" stroke="#f0e5de"/>
+    <image href="../../public/logo.png" x="68" y="120" width="146" height="48" preserveAspectRatio="xMidYMid meet"/>
+    <text x="228" y="150" fill="#af8170" font-size="12">员工点餐系统</text>
+    <g font-size="14">
+      <rect x="343" y="121" width="82" height="42" rx="21" fill="#fff0e8"/>
+      <path d="M363 137h15l-2 9h-11zM367 137l2-6h4" fill="none" stroke="#ed5a2a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="386" y="148" fill="#dc4e22" font-weight="700">点餐</text>
+      <text x="466" y="151" fill="#6f5c54">我的记录</text>
+      <text x="570" y="151" fill="#6f5c54">个人中心</text>
+    </g>
+    <circle cx="1083" cy="143" r="21" fill="#fff0e8"/>
+    <text x="1070" y="149" fill="#e15a2c" font-size="13" font-weight="700">张明</text>
+    <path d="M1121 140l5 5 5-5" fill="none" stroke="#9a7c70" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1148" y="125" width="40" height="36" rx="18" fill="#faf5f1"/>
+    <path d="M1162 142h12m-4-5 5 5-5 5" fill="none" stroke="#886e64" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Desktop page title and week selector -->
+    <text x="70" y="225" fill="#33241f" font-size="26" font-weight="700">员工点餐</text>
+    <text x="70" y="251" fill="#927a70" font-size="12">选择日期、餐次和供应商，再按要求选满菜品</text>
+    <rect x="514" y="204" width="654" height="52" rx="26" fill="#ffffff" stroke="#eee0d8"/>
+    <rect x="733" y="209" width="213" height="42" rx="21" fill="url(#brand)"/>
+    <text x="623" y="225" text-anchor="middle" fill="#5e4a42" font-size="12" font-weight="700">本周</text>
+    <text x="623" y="243" text-anchor="middle" fill="#42a765" font-size="10">已点餐 · 不可更改</text>
+    <text x="839" y="226" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">下周</text>
+    <text x="839" y="244" text-anchor="middle" fill="#ffe6da" font-size="10">7月27日 — 8月2日</text>
+    <text x="1056" y="225" text-anchor="middle" fill="#5e4a42" font-size="12" font-weight="700">下下周</text>
+    <text x="1056" y="243" text-anchor="middle" fill="#4d7fc3" font-size="10">菜单已发布</text>
+
+    <!-- Deadline banner -->
+    <rect x="70" y="274" width="1098" height="48" rx="15" fill="url(#deadline)" stroke="#f1d5a7"/>
+    <circle cx="95" cy="298" r="12" fill="#f6b94d"/>
+    <path d="M95 291v8l5 3" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="118" y="294" fill="#6b4b29" font-size="12" font-weight="700">点餐截止：7月26日（周日）16:00</text>
+    <text x="118" y="311" fill="#9c7649" font-size="10">所有餐次统一在用餐前一天 16:00 截止，请在截止前确认选择</text>
+    <rect x="1053" y="285" width="94" height="26" rx="13" fill="#ffffff"/>
+    <circle cx="1071" cy="298" r="4" fill="#e3a22c"/>
+    <text x="1083" y="302" fill="#a36d13" font-size="10">剩余 2 天</text>
+
+    <!-- Date rail -->
+    <rect x="70" y="340" width="178" height="576" rx="20" fill="#ffffff" filter="url(#softShadow)"/>
+    <text x="92" y="375" fill="#43312a" font-size="14" font-weight="700">选择日期</text>
+    <text x="226" y="375" text-anchor="end" fill="#a0877c" font-size="9">下周</text>
+    <rect x="86" y="393" width="146" height="62" rx="14" fill="#fff0e8" stroke="#f3a17f"/>
+    <rect x="86" y="393" width="5" height="62" rx="2.5" fill="#ef5b2a"/>
+    <text x="104" y="417" fill="#d94f24" font-size="12" font-weight="700">周一 · 07/27</text>
+    <text x="104" y="438" fill="#9a715f" font-size="9">3 个餐次可点</text>
+    <circle cx="218" cy="424" r="5" fill="#ef5b2a"/>
+    <g>
+      <rect x="86" y="463" width="146" height="55" rx="13" fill="#faf8f6"/>
+      <text x="104" y="486" fill="#5c4941" font-size="11" font-weight="700">周二 · 07/28</text>
+      <text x="104" y="504" fill="#9e887e" font-size="9">午餐已选择</text>
+      <circle cx="218" cy="490" r="5" fill="#46a667"/>
+      <rect x="86" y="526" width="146" height="55" rx="13" fill="#faf8f6"/>
+      <text x="104" y="549" fill="#5c4941" font-size="11" font-weight="700">周三 · 07/29</text>
+      <text x="104" y="567" fill="#9e887e" font-size="9">待选择</text>
+      <circle cx="218" cy="553" r="5" fill="#e6a72d"/>
+      <rect x="86" y="589" width="146" height="55" rx="13" fill="#faf8f6"/>
+      <text x="104" y="612" fill="#5c4941" font-size="11" font-weight="700">周四 · 07/30</text>
+      <text x="104" y="630" fill="#9e887e" font-size="9">待选择</text>
+      <circle cx="218" cy="616" r="5" fill="#e6a72d"/>
+      <rect x="86" y="652" width="146" height="55" rx="13" fill="#faf8f6"/>
+      <text x="104" y="675" fill="#5c4941" font-size="11" font-weight="700">周五 · 07/31</text>
+      <text x="104" y="693" fill="#9e887e" font-size="9">菜单已发布</text>
+      <circle cx="218" cy="679" r="5" fill="#4d7fc3"/>
+      <rect x="86" y="715" width="146" height="55" rx="13" fill="#faf8f6"/>
+      <text x="104" y="738" fill="#5c4941" font-size="11" font-weight="700">周六 · 08/01</text>
+      <text x="104" y="756" fill="#9e887e" font-size="9">仅午餐供餐</text>
+      <circle cx="218" cy="742" r="5" fill="#4d7fc3"/>
+      <rect x="86" y="778" width="146" height="55" rx="13" fill="#faf8f6"/>
+      <text x="104" y="801" fill="#5c4941" font-size="11" font-weight="700">周日 · 08/02</text>
+      <text x="104" y="819" fill="#9e887e" font-size="9">不供餐</text>
+      <circle cx="218" cy="805" r="5" fill="#b8b1ad"/>
+    </g>
+    <line x1="88" y1="850" x2="230" y2="850" stroke="#f0e4dc"/>
+    <circle cx="100" cy="873" r="4" fill="#46a667"/><text x="112" y="877" fill="#8e776d" font-size="9">已完成</text>
+    <circle cx="166" cy="873" r="4" fill="#e6a72d"/><text x="178" y="877" fill="#8e776d" font-size="9">待选择</text>
+
+    <!-- Main ordering panel -->
+    <rect x="266" y="340" width="604" height="576" rx="20" fill="#ffffff" filter="url(#softShadow)"/>
+    <text x="290" y="374" fill="#3e2d27" font-size="17" font-weight="700">周一 · 7月27日</text>
+    <text x="290" y="394" fill="#9a8176" font-size="10">请选择用餐餐次</text>
+    <rect x="615" y="354" width="231" height="38" rx="19" fill="#f7f3f0"/>
+    <text x="653" y="378" text-anchor="middle" fill="#8a746a" font-size="11">早餐</text>
+    <rect x="687" y="358" width="76" height="30" rx="15" fill="#ffffff" filter="url(#softShadow)"/>
+    <text x="725" y="378" text-anchor="middle" fill="#de5428" font-size="11" font-weight="700">午餐</text>
+    <text x="807" y="378" text-anchor="middle" fill="#8a746a" font-size="11">晚餐</text>
+
+    <!-- Supplier selection -->
+    <text x="290" y="430" fill="#4b3830" font-size="13" font-weight="700">选择供应商</text>
+    <text x="846" y="430" text-anchor="end" fill="#9a8176" font-size="9">单选 1 家</text>
+    <rect x="290" y="445" width="268" height="68" rx="14" fill="#fff5ee" stroke="#ef6a3c" stroke-width="1.5"/>
+    <circle cx="319" cy="479" r="18" fill="#ffded0"/>
+    <text x="319" y="484" text-anchor="middle" fill="#db5429" font-size="13" font-weight="700">隆</text>
+    <text x="346" y="473" fill="#402f28" font-size="12" font-weight="700">正宗隆江猪脚饭</text>
+    <text x="346" y="494" fill="#a17e6f" font-size="9">主菜 3 选 1 + 2 荤 1 素</text>
+    <circle cx="536" cy="479" r="9" fill="#ef5b2a"/>
+    <path d="M532 479l3 3 5-6" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="570" y="445" width="276" height="68" rx="14" fill="#faf8f6" stroke="#e6ddd7"/>
+    <circle cx="599" cy="479" r="18" fill="#e8f1ff"/>
+    <text x="599" y="484" text-anchor="middle" fill="#4d7fc3" font-size="13" font-weight="700">米</text>
+    <text x="626" y="473" fill="#402f28" font-size="12" font-weight="700">大米先生</text>
+    <text x="626" y="494" fill="#a17e6f" font-size="9">任选 3 个菜</text>
+    <circle cx="824" cy="479" r="9" fill="#ffffff" stroke="#cfc1b9"/>
+
+    <!-- Rule strip -->
+    <rect x="290" y="527" width="556" height="42" rx="12" fill="#eef4ff"/>
+    <circle cx="312" cy="548" r="10" fill="#4d7fc3"/>
+    <text x="312" y="552" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">i</text>
+    <text x="332" y="544" fill="#365e8f" font-size="10" font-weight="700">选餐规则</text>
+    <text x="332" y="560" fill="#6983a2" font-size="9">主菜 1 个（必选）+ 荤菜 2 个 + 素菜 1 个，必须恰好选满</text>
+
+    <!-- Dish groups -->
+    <text x="290" y="601" fill="#47352e" font-size="12" font-weight="700">主菜</text>
+    <rect x="330" y="585" width="42" height="23" rx="11.5" fill="#eaf7ee"/>
+    <text x="351" y="601" text-anchor="middle" fill="#388a54" font-size="9">1 / 1</text>
+    <rect x="290" y="618" width="169" height="50" rx="12" fill="url(#selected)" stroke="#4aa66a" stroke-width="1.4"/>
+    <text x="306" y="647" fill="#315c3e" font-size="11" font-weight="700">隆江猪脚</text>
+    <circle cx="443" cy="634" r="8" fill="#46a667"/><path d="M439 634l3 3 5-6" fill="none" stroke="#fff" stroke-width="1.3"/>
+    <rect x="470" y="618" width="169" height="50" rx="12" fill="#faf8f6" stroke="#e8ded8"/>
+    <text x="486" y="647" fill="#5a463e" font-size="11">香菇滑鸡</text>
+    <rect x="650" y="618" width="196" height="50" rx="12" fill="#faf8f6" stroke="#e8ded8"/>
+    <text x="666" y="647" fill="#5a463e" font-size="11">黑椒牛柳</text>
+
+    <text x="290" y="698" fill="#47352e" font-size="12" font-weight="700">荤菜</text>
+    <rect x="330" y="682" width="42" height="23" rx="11.5" fill="#eaf7ee"/>
+    <text x="351" y="698" text-anchor="middle" fill="#388a54" font-size="9">2 / 2</text>
+    <rect x="290" y="715" width="169" height="50" rx="12" fill="url(#selected)" stroke="#4aa66a" stroke-width="1.4"/>
+    <text x="306" y="744" fill="#315c3e" font-size="11" font-weight="700">红烧肉</text>
+    <circle cx="443" cy="731" r="8" fill="#46a667"/><path d="M439 731l3 3 5-6" fill="none" stroke="#fff" stroke-width="1.3"/>
+    <rect x="470" y="715" width="169" height="50" rx="12" fill="url(#selected)" stroke="#4aa66a" stroke-width="1.4"/>
+    <text x="486" y="744" fill="#315c3e" font-size="11" font-weight="700">青椒肉丝</text>
+    <circle cx="623" cy="731" r="8" fill="#46a667"/><path d="M619 731l3 3 5-6" fill="none" stroke="#fff" stroke-width="1.3"/>
+    <rect x="650" y="715" width="196" height="50" rx="12" fill="#faf8f6" stroke="#e8ded8"/>
+    <text x="666" y="744" fill="#5a463e" font-size="11">土豆烧鸡</text>
+
+    <text x="290" y="795" fill="#47352e" font-size="12" font-weight="700">素菜</text>
+    <rect x="330" y="779" width="42" height="23" rx="11.5" fill="#eaf7ee"/>
+    <text x="351" y="795" text-anchor="middle" fill="#388a54" font-size="9">1 / 1</text>
+    <rect x="290" y="812" width="169" height="50" rx="12" fill="url(#selected)" stroke="#4aa66a" stroke-width="1.4"/>
+    <text x="306" y="841" fill="#315c3e" font-size="11" font-weight="700">蒜蓉时蔬</text>
+    <circle cx="443" cy="828" r="8" fill="#46a667"/><path d="M439 828l3 3 5-6" fill="none" stroke="#fff" stroke-width="1.3"/>
+    <rect x="470" y="812" width="169" height="50" rx="12" fill="#faf8f6" stroke="#e8ded8"/>
+    <text x="486" y="841" fill="#5a463e" font-size="11">地三鲜</text>
+    <rect x="650" y="812" width="196" height="50" rx="12" fill="#faf8f6" stroke="#e8ded8"/>
+    <text x="666" y="841" fill="#5a463e" font-size="11">手撕包菜</text>
+    <text x="290" y="892" fill="#a0877c" font-size="9">菜品图片为可选项，无图片时使用清晰文字卡片</text>
+
+    <!-- Order summary -->
+    <rect x="888" y="340" width="280" height="576" rx="20" fill="#ffffff" filter="url(#softShadow)"/>
+    <rect x="888" y="340" width="280" height="78" rx="20" fill="#fff5ee"/>
+    <rect x="888" y="396" width="280" height="22" fill="#fff5ee"/>
+    <text x="912" y="374" fill="#49362e" font-size="16" font-weight="700">本次选择</text>
+    <text x="912" y="397" fill="#a37967" font-size="10">周一 · 午餐</text>
+    <rect x="1092" y="359" width="54" height="26" rx="13" fill="#eaf7ee"/>
+    <text x="1119" y="377" text-anchor="middle" fill="#388a54" font-size="10">4 / 4</text>
+    <text x="912" y="451" fill="#9b8176" font-size="10">供应商</text>
+    <text x="912" y="476" fill="#44322b" font-size="13" font-weight="700">正宗隆江猪脚饭</text>
+    <line x1="912" y1="494" x2="1144" y2="494" stroke="#f0e5de"/>
+    <text x="912" y="526" fill="#9b8176" font-size="10">主菜 · 1 份</text>
+    <rect x="912" y="538" width="232" height="34" rx="10" fill="#f1f9f3"/>
+    <circle cx="928" cy="555" r="5" fill="#46a667"/><text x="941" y="559" fill="#3f5d48" font-size="10">隆江猪脚</text>
+    <text x="912" y="604" fill="#9b8176" font-size="10">荤菜 · 2 份</text>
+    <rect x="912" y="616" width="111" height="34" rx="10" fill="#f1f9f3"/>
+    <circle cx="928" cy="633" r="5" fill="#46a667"/><text x="941" y="637" fill="#3f5d48" font-size="10">红烧肉</text>
+    <rect x="1033" y="616" width="111" height="34" rx="10" fill="#f1f9f3"/>
+    <circle cx="1049" cy="633" r="5" fill="#46a667"/><text x="1062" y="637" fill="#3f5d48" font-size="10">青椒肉丝</text>
+    <text x="912" y="682" fill="#9b8176" font-size="10">素菜 · 1 份</text>
+    <rect x="912" y="694" width="232" height="34" rx="10" fill="#f1f9f3"/>
+    <circle cx="928" cy="711" r="5" fill="#46a667"/><text x="941" y="715" fill="#3f5d48" font-size="10">蒜蓉时蔬</text>
+    <rect x="912" y="754" width="232" height="57" rx="13" fill="#eef4ff"/>
+    <circle cx="932" cy="782" r="10" fill="#4d7fc3"/>
+    <path d="M928 782l3 3 6-7" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="952" y="778" fill="#3b628f" font-size="10" font-weight="700">已满足选餐要求</text>
+    <text x="952" y="795" fill="#7289a4" font-size="9">提交后可在“我的记录”查看</text>
+    <rect x="912" y="832" width="232" height="48" rx="24" fill="url(#brand)"/>
+    <text x="1028" y="862" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">确认点餐</text>
+    <text x="1028" y="899" text-anchor="middle" fill="#a0877c" font-size="9">截止前可进入记录页修改或取消</text>
+
+    <!-- Mobile device -->
+    <rect x="1259" y="103" width="302" height="852" rx="42" fill="#2e211d" filter="url(#shadow)"/>
+    <rect x="1271" y="116" width="278" height="828" rx="31" fill="#fbf8f4"/>
+    <g clip-path="url(#mobileScreen)">
+      <rect x="1271" y="116" width="278" height="828" fill="#fbf8f4"/>
+      <rect x="1271" y="116" width="278" height="74" fill="#ffffff"/>
+      <image href="../../public/logo.png" x="1290" y="135" width="92" height="31" preserveAspectRatio="xMidYMid meet"/>
+      <circle cx="1516" cy="151" r="16" fill="#fff0e8"/>
+      <text x="1506" y="156" fill="#df572b" font-size="10" font-weight="700">张明</text>
+
+      <text x="1290" y="220" fill="#36251f" font-size="21" font-weight="700">下周点餐</text>
+      <text x="1290" y="243" fill="#9a8176" font-size="10">7月27日 — 8月2日</text>
+      <rect x="1290" y="258" width="239" height="40" rx="20" fill="#ffffff" stroke="#eee0d8"/>
+      <text x="1330" y="282" text-anchor="middle" fill="#6b574e" font-size="9">本周</text>
+      <rect x="1364" y="262" width="78" height="32" rx="16" fill="url(#brand)"/>
+      <text x="1403" y="282" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="700">下周</text>
+      <text x="1486" y="282" text-anchor="middle" fill="#6b574e" font-size="9">下下周</text>
+
+      <!-- Mobile date strip -->
+      <g text-anchor="middle">
+        <rect x="1290" y="314" width="41" height="54" rx="12" fill="#fff0e8" stroke="#ef6a3c"/>
+        <text x="1310" y="335" fill="#dc4e22" font-size="9" font-weight="700">周一</text><text x="1310" y="354" fill="#dc4e22" font-size="11" font-weight="700">27</text>
+        <rect x="1339" y="314" width="41" height="54" rx="12" fill="#ffffff"/>
+        <text x="1359" y="335" fill="#7f6b62" font-size="9">周二</text><text x="1359" y="354" fill="#4e3b33" font-size="11">28</text>
+        <rect x="1388" y="314" width="41" height="54" rx="12" fill="#ffffff"/>
+        <text x="1408" y="335" fill="#7f6b62" font-size="9">周三</text><text x="1408" y="354" fill="#4e3b33" font-size="11">29</text>
+        <rect x="1437" y="314" width="41" height="54" rx="12" fill="#ffffff"/>
+        <text x="1457" y="335" fill="#7f6b62" font-size="9">周四</text><text x="1457" y="354" fill="#4e3b33" font-size="11">30</text>
+        <rect x="1486" y="314" width="41" height="54" rx="12" fill="#ffffff"/>
+        <text x="1506" y="335" fill="#7f6b62" font-size="9">周五</text><text x="1506" y="354" fill="#4e3b33" font-size="11">31</text>
+      </g>
+
+      <!-- Mobile deadline and meals -->
+      <rect x="1290" y="382" width="239" height="49" rx="13" fill="url(#deadline)" stroke="#f1d5a7"/>
+      <circle cx="1309" cy="406" r="10" fill="#f6b94d"/>
+      <path d="M1309 400v7l4 2" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
+      <text x="1325" y="402" fill="#6b4b29" font-size="9" font-weight="700">截止：7月26日 周日 16:00</text>
+      <text x="1325" y="418" fill="#9c7649" font-size="8">请在截止前确认</text>
+      <rect x="1290" y="445" width="239" height="38" rx="19" fill="#f2ece8"/>
+      <text x="1330" y="468" text-anchor="middle" fill="#887168" font-size="9">早餐</text>
+      <rect x="1370" y="449" width="79" height="30" rx="15" fill="#ffffff" filter="url(#softShadow)"/>
+      <text x="1409" y="468" text-anchor="middle" fill="#dc4e22" font-size="9" font-weight="700">午餐</text>
+      <text x="1489" y="468" text-anchor="middle" fill="#887168" font-size="9">晚餐</text>
+
+      <!-- Mobile supplier card -->
+      <text x="1290" y="514" fill="#44322b" font-size="13" font-weight="700">选择供应商</text>
+      <text x="1529" y="514" text-anchor="end" fill="#9a8176" font-size="8">单选 1 家</text>
+      <rect x="1290" y="528" width="239" height="63" rx="14" fill="#fff5ee" stroke="#ef6a3c"/>
+      <circle cx="1318" cy="559" r="16" fill="#ffded0"/>
+      <text x="1318" y="564" text-anchor="middle" fill="#db5429" font-size="11" font-weight="700">隆</text>
+      <text x="1343" y="553" fill="#402f28" font-size="10" font-weight="700">正宗隆江猪脚饭</text>
+      <text x="1343" y="572" fill="#a17e6f" font-size="8">主菜 1 + 2 荤 1 素</text>
+      <circle cx="1509" cy="559" r="8" fill="#ef5b2a"/>
+      <path d="M1505 559l3 3 5-6" fill="none" stroke="#ffffff" stroke-width="1.3"/>
+
+      <!-- Mobile compact dish choices -->
+      <text x="1290" y="622" fill="#44322b" font-size="13" font-weight="700">选择菜品</text>
+      <rect x="1468" y="607" width="61" height="22" rx="11" fill="#eaf7ee"/>
+      <text x="1498" y="622" text-anchor="middle" fill="#388a54" font-size="8">已选 4 / 4</text>
+      <text x="1290" y="649" fill="#8d766c" font-size="9">主菜 · 选 1</text>
+      <rect x="1290" y="659" width="115" height="46" rx="12" fill="url(#selected)" stroke="#4aa66a"/>
+      <text x="1303" y="687" fill="#315c3e" font-size="9" font-weight="700">隆江猪脚</text>
+      <circle cx="1391" cy="673" r="7" fill="#46a667"/><path d="M1388 673l2 2 4-5" fill="none" stroke="#fff" stroke-width="1.1"/>
+      <rect x="1414" y="659" width="115" height="46" rx="12" fill="#ffffff" stroke="#e8ded8"/>
+      <text x="1427" y="687" fill="#5a463e" font-size="9">香菇滑鸡</text>
+
+      <text x="1290" y="729" fill="#8d766c" font-size="9">荤菜 · 选 2</text>
+      <rect x="1290" y="739" width="73" height="42" rx="11" fill="url(#selected)" stroke="#4aa66a"/>
+      <text x="1326" y="764" text-anchor="middle" fill="#315c3e" font-size="8" font-weight="700">红烧肉</text>
+      <rect x="1372" y="739" width="75" height="42" rx="11" fill="url(#selected)" stroke="#4aa66a"/>
+      <text x="1409" y="764" text-anchor="middle" fill="#315c3e" font-size="8" font-weight="700">青椒肉丝</text>
+      <rect x="1456" y="739" width="73" height="42" rx="11" fill="#ffffff" stroke="#e8ded8"/>
+      <text x="1492" y="764" text-anchor="middle" fill="#5a463e" font-size="8">土豆烧鸡</text>
+
+      <!-- Sticky submit area -->
+      <rect x="1271" y="805" width="278" height="87" fill="#ffffff" filter="url(#softShadow)"/>
+      <text x="1290" y="832" fill="#4b3830" font-size="10" font-weight="700">已选 4 / 4</text>
+      <text x="1290" y="850" fill="#42a765" font-size="8">已满足选餐要求</text>
+      <rect x="1412" y="818" width="117" height="42" rx="21" fill="url(#brand)"/>
+      <text x="1470" y="844" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">确认点餐</text>
+
+      <!-- Mobile bottom navigation -->
+      <rect x="1271" y="892" width="278" height="52" fill="#ffffff"/>
+      <line x1="1271" y1="892" x2="1549" y2="892" stroke="#eee2db"/>
+      <g font-size="9" text-anchor="middle">
+        <path d="M1310 908h14l-2 8h-10zM1314 908l2-5h4" fill="none" stroke="#ed5a2a" stroke-width="1.4" stroke-linejoin="round"/>
+        <text x="1317" y="934" fill="#dc4e22" font-weight="700">点餐</text>
+        <rect x="1399" y="904" width="13" height="14" rx="2" fill="none" stroke="#a38b80" stroke-width="1.4"/>
+        <path d="M1402 908h7m-7 4h7" stroke="#a38b80" stroke-width="1.2"/>
+        <text x="1406" y="934" fill="#9b847a">记录</text>
+        <circle cx="1494" cy="909" r="5" fill="none" stroke="#a38b80" stroke-width="1.5"/>
+        <path d="M1486 920c2-7 14-7 16 0" fill="none" stroke="#a38b80" stroke-width="1.5" stroke-linecap="round"/>
+        <text x="1494" y="934" fill="#9b847a">我的</text>
+      </g>
+    </g>
+    <rect x="1354" y="123" width="102" height="19" rx="10" fill="#2e211d"/>
+  </g>
+</svg>

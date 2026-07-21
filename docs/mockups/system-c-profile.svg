@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff8ef"/>
+      <stop offset="0.56" stop-color="#fff4ee"/>
+      <stop offset="1" stop-color="#edf5ff"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff6a1a"/>
+      <stop offset="1" stop-color="#f04a24"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff7a2f"/>
+      <stop offset="1" stop-color="#ef4d2b"/>
+    </linearGradient>
+    <linearGradient id="warmSoft" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff6e9"/>
+      <stop offset="1" stop-color="#fff0eb"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#7f4b34" flood-opacity="0.13"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#7f4b34" flood-opacity="0.10"/>
+    </filter>
+    <clipPath id="mobileScreen"><rect x="1271" y="116" width="278" height="828" rx="31"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#canvas)"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+    <text x="40" y="48" fill="#33241f" font-size="26" font-weight="700">方案 C · 个人中心</text>
+    <text x="40" y="76" fill="#927a70" font-size="14">暖橙品牌语言 · 清晰双栏信息 · PC 与手机全功能适配</text>
+
+    <!-- Desktop shell -->
+    <rect x="40" y="104" width="1168" height="850" rx="26" fill="#fbf8f4" filter="url(#shadow)"/>
+    <rect x="40" y="104" width="1168" height="78" rx="26" fill="#ffffff"/>
+    <rect x="40" y="156" width="1168" height="26" fill="#ffffff"/>
+    <line x1="40" y1="182" x2="1208" y2="182" stroke="#f0e5de"/>
+    <image href="../../public/logo.png" x="68" y="120" width="146" height="48" preserveAspectRatio="xMidYMid meet"/>
+    <text x="228" y="150" fill="#af8170" font-size="12">员工点餐系统</text>
+
+    <!-- Desktop navigation -->
+    <g font-size="14">
+      <text x="376" y="151" fill="#6f5c54">点餐</text>
+      <text x="462" y="151" fill="#6f5c54">我的记录</text>
+      <rect x="552" y="121" width="102" height="42" rx="21" fill="#fff0e8"/>
+      <circle cx="574" cy="142" r="8" fill="none" stroke="#ef5b2a" stroke-width="1.7"/>
+      <path d="M565 155c2-6 16-6 18 0" fill="none" stroke="#ef5b2a" stroke-width="1.7" stroke-linecap="round"/>
+      <text x="589" y="148" fill="#dc4e22" font-weight="700">个人中心</text>
+    </g>
+    <circle cx="1083" cy="143" r="21" fill="#fff0e8"/>
+    <text x="1070" y="149" fill="#e15a2c" font-size="13" font-weight="700">张明</text>
+    <path d="M1121 140l5 5 5-5" fill="none" stroke="#9a7c70" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1148" y="125" width="40" height="36" rx="18" fill="#faf5f1"/>
+    <path d="M1162 142h12m-4-5 5 5-5 5" fill="none" stroke="#886e64" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Desktop content heading -->
+    <text x="80" y="235" fill="#33241f" font-size="28" font-weight="700">个人中心</text>
+    <text x="80" y="263" fill="#927a70" font-size="13">管理个人资料与账户安全</text>
+    <rect x="1002" y="218" width="166" height="38" rx="19" fill="#eef8f1"/>
+    <circle cx="1024" cy="237" r="6" fill="#43a765"/>
+    <text x="1040" y="242" fill="#378954" font-size="12">账户状态正常</text>
+
+    <!-- Left identity card -->
+    <rect x="80" y="292" width="318" height="618" rx="22" fill="#ffffff" filter="url(#softShadow)"/>
+    <rect x="80" y="292" width="318" height="178" rx="22" fill="url(#hero)"/>
+    <rect x="80" y="442" width="318" height="28" fill="url(#hero)"/>
+    <circle cx="239" cy="355" r="43" fill="#ffffff" fill-opacity="0.23" stroke="#ffffff" stroke-opacity="0.62" stroke-width="2"/>
+    <text x="216" y="368" fill="#ffffff" font-size="31" font-weight="700">张明</text>
+    <text x="213" y="421" fill="#ffffff" font-size="20" font-weight="700">张明</text>
+    <text x="197" y="447" fill="#ffe7db" font-size="12">技术部 · 普通员工</text>
+    <rect x="106" y="494" width="266" height="66" rx="14" fill="#fff8f2"/>
+    <circle cx="133" cy="527" r="15" fill="#ffe6d7"/>
+    <path d="M127 527l4 4 8-9" fill="none" stroke="#ef5b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="157" y="522" fill="#3e2d27" font-size="13" font-weight="700">身份信息已同步</text>
+    <text x="157" y="543" fill="#9a8176" font-size="11">如需变更姓名或部门，请联系管理员</text>
+    <text x="106" y="604" fill="#4a3730" font-size="15" font-weight="700">账户概览</text>
+    <line x1="106" y1="624" x2="372" y2="624" stroke="#f0e4dc"/>
+    <text x="108" y="657" fill="#9b8176" font-size="12">用户名</text>
+    <text x="372" y="657" text-anchor="end" fill="#46342d" font-size="13" font-weight="700">zhangming</text>
+    <text x="108" y="696" fill="#9b8176" font-size="12">所属部门</text>
+    <text x="372" y="696" text-anchor="end" fill="#46342d" font-size="13" font-weight="700">技术部</text>
+    <text x="108" y="735" fill="#9b8176" font-size="12">账户角色</text>
+    <rect x="313" y="717" width="59" height="25" rx="12.5" fill="#edf4ff"/>
+    <text x="342" y="734" text-anchor="middle" fill="#3972b6" font-size="11">员工</text>
+    <rect x="106" y="778" width="266" height="92" rx="15" fill="#f3f7ff"/>
+    <circle cx="132" cy="807" r="13" fill="#dfeaff"/>
+    <path d="M127 808v-5a5 5 0 0110 0v5m-11 0h12v9h-12z" fill="none" stroke="#4d7fc3" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="156" y="811" fill="#355b88" font-size="12" font-weight="700">安全提示</text>
+    <text x="128" y="842" fill="#6d83a0" font-size="11">建议定期更新密码，避免与其他系统共用。</text>
+
+    <!-- Right information card -->
+    <rect x="422" y="292" width="746" height="260" rx="22" fill="#ffffff" filter="url(#softShadow)"/>
+    <circle cx="458" cy="333" r="17" fill="#fff0e8"/>
+    <path d="M451 335c2-7 12-7 14 0m-7-11a5 5 0 110 10 5 5 0 010-10z" fill="none" stroke="#ee5b2c" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="486" y="339" fill="#392821" font-size="18" font-weight="700">基本资料</text>
+    <text x="1138" y="338" text-anchor="end" fill="#a0877c" font-size="11">由管理员统一维护</text>
+    <line x1="452" y1="364" x2="1138" y2="364" stroke="#f0e5de"/>
+    <g font-size="12">
+      <text x="456" y="406" fill="#a0877c">用户名</text>
+      <text x="456" y="434" fill="#3e2d27" font-size="14" font-weight="700">zhangming</text>
+      <text x="684" y="406" fill="#a0877c">姓名</text>
+      <text x="684" y="434" fill="#3e2d27" font-size="14" font-weight="700">张明</text>
+      <text x="912" y="406" fill="#a0877c">所属部门</text>
+      <text x="912" y="434" fill="#3e2d27" font-size="14" font-weight="700">技术部</text>
+      <text x="456" y="480" fill="#a0877c">角色</text>
+      <rect x="456" y="493" width="72" height="28" rx="14" fill="#edf4ff"/>
+      <text x="492" y="512" text-anchor="middle" fill="#3972b6" font-size="11">普通员工</text>
+      <text x="684" y="480" fill="#a0877c">账户状态</text>
+      <rect x="684" y="493" width="60" height="28" rx="14" fill="#eaf7ee"/>
+      <circle cx="701" cy="507" r="4" fill="#42a765"/>
+      <text x="718" y="512" text-anchor="middle" fill="#378954" font-size="11">启用</text>
+      <text x="912" y="480" fill="#a0877c">资料变更</text>
+      <text x="912" y="510" fill="#745f56" font-size="13">请联系系统管理员</text>
+    </g>
+
+    <!-- Password card -->
+    <rect x="422" y="576" width="746" height="334" rx="22" fill="#ffffff" filter="url(#softShadow)"/>
+    <circle cx="458" cy="617" r="17" fill="#eef4ff"/>
+    <path d="M452 615v-4a6 6 0 0112 0v4m-14 0h16v12h-16z" fill="none" stroke="#4679bc" stroke-width="1.6" stroke-linejoin="round"/>
+    <text x="486" y="623" fill="#392821" font-size="18" font-weight="700">修改密码</text>
+    <text x="486" y="644" fill="#9b8176" font-size="11">修改成功后，系统将要求重新登录</text>
+    <line x1="452" y1="664" x2="1138" y2="664" stroke="#f0e5de"/>
+    <g>
+      <text x="456" y="700" fill="#675249" font-size="12">原密码</text>
+      <rect x="456" y="712" width="204" height="46" rx="11" fill="#fdfbf9" stroke="#e9ddd6"/>
+      <text x="474" y="740" fill="#bea99f" font-size="12">请输入当前密码</text>
+      <circle cx="637" cy="735" r="7" fill="none" stroke="#aa9185"/>
+      <path d="M631 735c4-6 8-6 12 0-4 6-8 6-12 0z" fill="none" stroke="#aa9185" stroke-width="1.2"/>
+      <text x="688" y="700" fill="#675249" font-size="12">新密码</text>
+      <rect x="688" y="712" width="204" height="46" rx="11" fill="#fdfbf9" stroke="#e9ddd6"/>
+      <text x="706" y="740" fill="#bea99f" font-size="12">至少 6 位</text>
+      <text x="920" y="700" fill="#675249" font-size="12">确认新密码</text>
+      <rect x="920" y="712" width="218" height="46" rx="11" fill="#fdfbf9" stroke="#e9ddd6"/>
+      <text x="938" y="740" fill="#bea99f" font-size="12">再次输入新密码</text>
+    </g>
+    <rect x="456" y="782" width="682" height="50" rx="12" fill="url(#warmSoft)"/>
+    <circle cx="480" cy="807" r="11" fill="#ffdcca"/>
+    <text x="480" y="811" text-anchor="middle" fill="#d85428" font-size="12" font-weight="700">!</text>
+    <text x="501" y="811" fill="#8b685a" font-size="11">密码至少 6 位，建议包含字母与数字；请勿向他人透露账户密码。</text>
+    <rect x="992" y="850" width="146" height="42" rx="21" fill="url(#brand)"/>
+    <text x="1065" y="876" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">保存修改</text>
+    <rect x="892" y="850" width="86" height="42" rx="21" fill="#ffffff" stroke="#eadbd3"/>
+    <text x="935" y="876" text-anchor="middle" fill="#8d7469" font-size="13">清空</text>
+
+    <!-- Mobile device -->
+    <rect x="1259" y="103" width="302" height="852" rx="42" fill="#2e211d" filter="url(#shadow)"/>
+    <rect x="1271" y="116" width="278" height="828" rx="31" fill="#fbf8f4"/>
+    <g clip-path="url(#mobileScreen)">
+      <rect x="1271" y="116" width="278" height="828" fill="#fbf8f4"/>
+      <rect x="1271" y="116" width="278" height="84" fill="#ffffff"/>
+      <image href="../../public/logo.png" x="1290" y="137" width="98" height="33" preserveAspectRatio="xMidYMid meet"/>
+      <circle cx="1516" cy="153" r="17" fill="#fff0e8"/>
+      <text x="1505" y="158" fill="#df572b" font-size="11" font-weight="700">张明</text>
+
+      <text x="1291" y="234" fill="#36251f" font-size="22" font-weight="700">个人中心</text>
+      <text x="1291" y="257" fill="#9a8176" font-size="11">账户资料与安全设置</text>
+
+      <rect x="1291" y="278" width="238" height="158" rx="20" fill="url(#hero)" filter="url(#softShadow)"/>
+      <circle cx="1334" cy="324" r="26" fill="#ffffff" fill-opacity="0.24" stroke="#ffffff" stroke-opacity="0.6"/>
+      <text x="1319" y="333" fill="#ffffff" font-size="20" font-weight="700">张明</text>
+      <text x="1374" y="314" fill="#ffffff" font-size="17" font-weight="700">张明</text>
+      <text x="1374" y="337" fill="#ffe8dc" font-size="11">技术部 · 普通员工</text>
+      <rect x="1311" y="370" width="198" height="44" rx="12" fill="#ffffff" fill-opacity="0.18"/>
+      <circle cx="1330" cy="392" r="5" fill="#ffffff"/>
+      <text x="1343" y="396" fill="#ffffff" font-size="11">账户状态正常</text>
+
+      <rect x="1291" y="454" width="238" height="188" rx="18" fill="#ffffff" filter="url(#softShadow)"/>
+      <text x="1311" y="487" fill="#3e2d27" font-size="15" font-weight="700">基本资料</text>
+      <text x="1509" y="487" text-anchor="end" fill="#a1877c" font-size="9">管理员维护</text>
+      <line x1="1311" y1="502" x2="1509" y2="502" stroke="#f0e4dc"/>
+      <text x="1311" y="530" fill="#a0877c" font-size="10">用户名</text>
+      <text x="1509" y="530" text-anchor="end" fill="#44322b" font-size="11" font-weight="700">zhangming</text>
+      <text x="1311" y="561" fill="#a0877c" font-size="10">姓名</text>
+      <text x="1509" y="561" text-anchor="end" fill="#44322b" font-size="11" font-weight="700">张明</text>
+      <text x="1311" y="592" fill="#a0877c" font-size="10">部门</text>
+      <text x="1509" y="592" text-anchor="end" fill="#44322b" font-size="11" font-weight="700">技术部</text>
+      <text x="1311" y="623" fill="#a0877c" font-size="10">角色</text>
+      <rect x="1462" y="606" width="47" height="23" rx="11.5" fill="#edf4ff"/>
+      <text x="1485" y="622" text-anchor="middle" fill="#3972b6" font-size="9">员工</text>
+
+      <rect x="1291" y="660" width="238" height="164" rx="18" fill="#ffffff" filter="url(#softShadow)"/>
+      <text x="1311" y="694" fill="#3e2d27" font-size="15" font-weight="700">账户安全</text>
+      <rect x="1311" y="713" width="198" height="42" rx="11" fill="#fdfbf9" stroke="#e9ddd6"/>
+      <text x="1326" y="739" fill="#b29b91" font-size="10">原密码</text>
+      <rect x="1311" y="766" width="95" height="40" rx="10" fill="#fdfbf9" stroke="#e9ddd6"/>
+      <text x="1326" y="791" fill="#b29b91" font-size="10">新密码</text>
+      <rect x="1414" y="766" width="95" height="40" rx="10" fill="#fdfbf9" stroke="#e9ddd6"/>
+      <text x="1429" y="791" fill="#b29b91" font-size="10">确认密码</text>
+      <rect x="1291" y="838" width="238" height="44" rx="14" fill="url(#brand)"/>
+      <text x="1410" y="866" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">保存修改</text>
+
+      <!-- Mobile bottom navigation -->
+      <rect x="1271" y="892" width="278" height="52" fill="#ffffff"/>
+      <line x1="1271" y1="892" x2="1549" y2="892" stroke="#eee2db"/>
+      <g font-size="9" text-anchor="middle">
+        <path d="M1310 908h14l-2 8h-10zM1314 908l2-5h4" fill="none" stroke="#a38b80" stroke-width="1.4" stroke-linejoin="round"/>
+        <text x="1317" y="934" fill="#9b847a">点餐</text>
+        <rect x="1399" y="904" width="13" height="14" rx="2" fill="none" stroke="#a38b80" stroke-width="1.4"/>
+        <path d="M1402 908h7m-7 4h7" stroke="#a38b80" stroke-width="1.2"/>
+        <text x="1406" y="934" fill="#9b847a">记录</text>
+        <circle cx="1494" cy="909" r="5" fill="none" stroke="#ed5a2a" stroke-width="1.5"/>
+        <path d="M1486 920c2-7 14-7 16 0" fill="none" stroke="#ed5a2a" stroke-width="1.5" stroke-linecap="round"/>
+        <text x="1494" y="934" fill="#dc4e22" font-weight="700">我的</text>
+      </g>
+    </g>
+    <rect x="1354" y="123" width="102" height="19" rx="10" fill="#2e211d"/>
+  </g>
+</svg>

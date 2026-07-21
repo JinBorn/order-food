@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff9f4"/>
+      <stop offset="0.56" stop-color="#f8f5f2"/>
+      <stop offset="1" stop-color="#eef4fb"/>
+    </linearGradient>
+    <linearGradient id="sidebar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2821"/>
+      <stop offset="1" stop-color="#251b18"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6b18"/>
+      <stop offset="0.58" stop-color="#f25525"/>
+      <stop offset="1" stop-color="#dd402b"/>
+    </linearGradient>
+    <linearGradient id="warmPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8f1"/>
+      <stop offset="1" stop-color="#fff0e6"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#765443" flood-opacity="0.13"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#765443" flood-opacity="0.09"/>
+    </filter>
+    <clipPath id="desktopClip"><rect x="34" y="74" width="1190" height="878" rx="27"/></clipPath>
+    <clipPath id="phoneClip"><rect x="1284" y="112" width="276" height="806" rx="34"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#canvas)"/>
+  <circle cx="48" cy="40" r="155" fill="#ffe8da" opacity="0.7"/>
+  <circle cx="1552" cy="930" r="200" fill="#e6f0fb" opacity="0.72"/>
+  <text x="34" y="45" fill="#3a2923" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700">方案 C · 管理员用户管理</text>
+  <text x="329" y="45" fill="#9a776a" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13">PC 高效表格 + 手机信息卡片 · 全功能响应式</text>
+
+  <!-- Desktop frame -->
+  <rect x="34" y="74" width="1190" height="878" rx="27" fill="#f8f6f4" filter="url(#shadow)"/>
+  <g clip-path="url(#desktopClip)" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <!-- Sidebar -->
+    <rect x="34" y="74" width="226" height="878" fill="url(#sidebar)"/>
+    <rect x="56" y="101" width="182" height="62" rx="13" fill="#fff"/>
+    <image x="67" y="114" width="160" height="36" preserveAspectRatio="xMidYMid meet" href="../../public/logo.png"/>
+    <text x="58" y="205" fill="#aa9186" font-size="10" letter-spacing="2">管理工作台</text>
+
+    <g font-size="13">
+      <rect x="50" y="224" width="194" height="46" rx="13" fill="#f35a2b" opacity="0.15"/>
+      <circle cx="75" cy="247" r="10" fill="#ef6035"/>
+      <path d="M70 247 h10 M75 242 v10" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="98" y="252" fill="#ffe6d9" font-weight="700">工作台</text>
+
+      <circle cx="75" cy="306" r="10" fill="#49362f"/>
+      <path d="M69 301 h12 v10 h-12Z M72 298 h6" fill="none" stroke="#bca69c" stroke-width="1.5"/>
+      <text x="98" y="311" fill="#c9b7af">菜单管理</text>
+
+      <circle cx="75" cy="359" r="10" fill="#49362f"/>
+      <path d="M70 362 q5-12 10 0 M72 354 h6" fill="none" stroke="#bca69c" stroke-width="1.5"/>
+      <text x="98" y="364" fill="#c9b7af">供应商管理</text>
+
+      <rect x="50" y="389" width="194" height="48" rx="13" fill="url(#brand)"/>
+      <circle cx="75" cy="413" r="10" fill="#fff" opacity="0.2"/>
+      <circle cx="75" cy="409" r="3" fill="none" stroke="#fff" stroke-width="1.5"/>
+      <path d="M69 418 q6-9 12 0" fill="none" stroke="#fff" stroke-width="1.5"/>
+      <text x="98" y="418" fill="#fff" font-weight="700">用户管理</text>
+      <rect x="211" y="404" width="20" height="18" rx="9" fill="#fff" opacity="0.2"/>
+      <text x="221" y="417" text-anchor="middle" fill="#fff" font-size="9">191</text>
+
+      <circle cx="75" cy="472" r="10" fill="#49362f"/>
+      <path d="M70 478 v-7 M75 478 v-12 M80 478 v-17" stroke="#bca69c" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="98" y="477" fill="#c9b7af">点餐汇总</text>
+
+      <circle cx="75" cy="525" r="10" fill="#49362f"/>
+      <path d="M70 520 h10 v10 h-10Z M73 523 h4 M73 526 h4" fill="none" stroke="#bca69c" stroke-width="1.4"/>
+      <text x="98" y="530" fill="#c9b7af">操作日志</text>
+    </g>
+
+    <line x1="58" y1="570" x2="236" y2="570" stroke="#4b3831"/>
+    <text x="58" y="609" fill="#806d65" font-size="10" letter-spacing="2">系统</text>
+    <circle cx="75" cy="647" r="10" fill="#49362f"/>
+    <path d="M75 640 v14 M68 647 h14" stroke="#bca69c" stroke-width="1.4"/>
+    <text x="98" y="652" fill="#c9b7af" font-size="13">系统设置</text>
+
+    <rect x="50" y="866" width="194" height="60" rx="15" fill="#fff" opacity="0.06"/>
+    <circle cx="76" cy="896" r="17" fill="#f26a3c"/>
+    <text x="76" y="901" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">管</text>
+    <text x="103" y="892" fill="#f6e8e1" font-size="12" font-weight="700">系统管理员</text>
+    <text x="103" y="911" fill="#9f8880" font-size="9.5">技术部 · 超级管理员</text>
+    <path d="M218 891 l5 5-5 5" fill="none" stroke="#a99086" stroke-width="1.5"/>
+
+    <!-- Main background + topbar -->
+    <rect x="260" y="74" width="964" height="878" fill="#faf8f6"/>
+    <rect x="260" y="74" width="964" height="68" fill="#fff"/>
+    <path d="M286 108 h17 M286 102 h17 M286 114 h17" stroke="#80655b" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="324" y="113" fill="#8e756b" font-size="12">系统管理</text>
+    <path d="M391 106 l5 5-5 5" fill="none" stroke="#b9a69e" stroke-width="1.5"/>
+    <text x="408" y="113" fill="#3b2a24" font-size="12" font-weight="700">用户管理</text>
+
+    <rect x="927" y="91" width="148" height="34" rx="17" fill="#faf4f0"/>
+    <circle cx="950" cy="108" r="7" fill="none" stroke="#ad9185" stroke-width="1.5"/>
+    <path d="M955 113 l5 5" stroke="#ad9185" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="968" y="112" fill="#ad9185" font-size="10">全局搜索</text>
+    <circle cx="1100" cy="108" r="16" fill="#fff5ef"/>
+    <path d="M1095 113 q5-3 10 0 M1097 106 a3 3 0 1 1 6 0" fill="none" stroke="#e65b32" stroke-width="1.4"/>
+    <circle cx="1150" cy="108" r="17" fill="#f2673b"/>
+    <text x="1150" y="113" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">管</text>
+    <path d="M1178 105 l5 5 5-5" fill="none" stroke="#9d8276" stroke-width="1.4"/>
+
+    <!-- Header -->
+    <text x="292" y="196" fill="#33241f" font-size="27" font-weight="700">用户管理</text>
+    <text x="292" y="225" fill="#9b8075" font-size="12">维护系统用户、部门与账号状态，共 191 名启用员工</text>
+    <rect x="1072" y="181" width="118" height="42" rx="13" fill="url(#brand)" filter="url(#softShadow)"/>
+    <path d="M1092 202 h12 M1098 196 v12" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="1114" y="207" fill="#fff" font-size="12" font-weight="700">新增用户</text>
+
+    <!-- Stats -->
+    <g filter="url(#softShadow)">
+      <rect x="292" y="258" width="206" height="92" rx="17" fill="#fff"/>
+      <rect x="514" y="258" width="206" height="92" rx="17" fill="#fff"/>
+      <rect x="736" y="258" width="206" height="92" rx="17" fill="#fff"/>
+      <rect x="958" y="258" width="232" height="92" rx="17" fill="url(#warmPanel)"/>
+    </g>
+    <circle cx="329" cy="304" r="20" fill="#fff0e8"/>
+    <circle cx="329" cy="299" r="5" fill="none" stroke="#ed6137" stroke-width="1.8"/>
+    <path d="M320 313 q9-14 18 0" fill="none" stroke="#ed6137" stroke-width="1.8"/>
+    <text x="361" y="290" fill="#a08479" font-size="10.5">用户总数</text><text x="361" y="322" fill="#34251f" font-size="25" font-weight="700">196</text>
+
+    <circle cx="551" cy="304" r="20" fill="#e9f8ee"/>
+    <path d="M543 304 l5 5 11-12" fill="none" stroke="#36a264" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="583" y="290" fill="#849c8a" font-size="10.5">启用账号</text><text x="583" y="322" fill="#34251f" font-size="25" font-weight="700">191</text>
+
+    <circle cx="773" cy="304" r="20" fill="#eaf3ff"/>
+    <path d="M764 307 h18 M768 300 h10 M771 293 h4" stroke="#3d7fca" stroke-width="2" stroke-linecap="round"/>
+    <text x="805" y="290" fill="#8194a9" font-size="10.5">部门数量</text><text x="805" y="322" fill="#34251f" font-size="25" font-weight="700">8</text>
+
+    <circle cx="995" cy="304" r="20" fill="#fff1d8"/>
+    <path d="M995 293 v13 M995 313 v1" stroke="#d58f20" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="1027" y="290" fill="#9d8566" font-size="10.5">待完善资料</text><text x="1027" y="322" fill="#34251f" font-size="25" font-weight="700">5</text>
+
+    <!-- Data card -->
+    <rect x="292" y="374" width="898" height="532" rx="20" fill="#fff" filter="url(#softShadow)"/>
+    <text x="318" y="414" fill="#3b2a24" font-size="15" font-weight="700">用户列表</text>
+    <text x="388" y="414" fill="#aa9187" font-size="10.5">实时更新</text>
+
+    <!-- Filters -->
+    <rect x="318" y="438" width="214" height="40" rx="12" fill="#fcfaf8" stroke="#eaded8"/>
+    <circle cx="340" cy="458" r="6" fill="none" stroke="#b39b91" stroke-width="1.4"/><path d="M344 462 l5 5" stroke="#b39b91" stroke-width="1.4"/>
+    <text x="358" y="462" fill="#b39b91" font-size="10.5">搜索姓名、工号或手机号</text>
+    <rect x="544" y="438" width="120" height="40" rx="12" fill="#fcfaf8" stroke="#eaded8"/>
+    <text x="562" y="462" fill="#755f56" font-size="10.5">全部部门</text><path d="M640 454 l5 5 5-5" fill="none" stroke="#a78f84" stroke-width="1.3"/>
+    <rect x="676" y="438" width="104" height="40" rx="12" fill="#fcfaf8" stroke="#eaded8"/>
+    <text x="694" y="462" fill="#755f56" font-size="10.5">全部状态</text><path d="M757 454 l5 5 5-5" fill="none" stroke="#a78f84" stroke-width="1.3"/>
+    <rect x="1047" y="438" width="117" height="40" rx="12" fill="#fff6f1"/>
+    <path d="M1067 451 v15 M1062 456 l5-5 5 5" fill="none" stroke="#e75b32" stroke-width="1.5"/>
+    <text x="1081" y="462" fill="#d95630" font-size="10.5">批量导入</text>
+
+    <!-- Table header -->
+    <rect x="318" y="494" width="846" height="42" rx="10" fill="#faf7f5"/>
+    <text x="338" y="520" fill="#9a8379" font-size="10">用户</text>
+    <text x="525" y="520" fill="#9a8379" font-size="10">工号</text>
+    <text x="632" y="520" fill="#9a8379" font-size="10">部门</text>
+    <text x="754" y="520" fill="#9a8379" font-size="10">角色</text>
+    <text x="865" y="520" fill="#9a8379" font-size="10">账号状态</text>
+    <text x="1011" y="520" fill="#9a8379" font-size="10">最近登录</text>
+    <text x="1134" y="520" text-anchor="end" fill="#9a8379" font-size="10">操作</text>
+
+    <!-- Rows -->
+    <g>
+      <rect x="318" y="546" width="846" height="60" rx="10" fill="#fff"/>
+      <circle cx="345" cy="576" r="17" fill="#fff0e9"/><text x="345" y="581" text-anchor="middle" fill="#e35b34" font-size="10" font-weight="700">陈</text>
+      <text x="371" y="571" fill="#3f2e28" font-size="11.5" font-weight="700">陈小明</text><text x="371" y="589" fill="#a58c82" font-size="9">138****2631</text>
+      <text x="525" y="580" fill="#6f5850" font-size="10.5">W04318</text>
+      <rect x="620" y="564" width="65" height="24" rx="12" fill="#eaf3ff"/><text x="652" y="580" text-anchor="middle" fill="#3d78b8" font-size="9.5">技术部</text>
+      <text x="754" y="580" fill="#6f5850" font-size="10.5">普通员工</text>
+      <rect x="854" y="564" width="61" height="24" rx="12" fill="#e7f7ed"/><circle cx="870" cy="576" r="3.5" fill="#39a264"/><text x="889" y="580" text-anchor="middle" fill="#348c59" font-size="9.5">启用</text>
+      <text x="1011" y="580" fill="#8d766d" font-size="9.5">今天 09:28</text>
+      <text x="1094" y="580" fill="#e05a33" font-size="10">编辑</text><circle cx="1134" cy="576" r="13" fill="#faf5f2"/><text x="1134" y="580" text-anchor="middle" fill="#927a70" font-size="11">•••</text>
+      <line x1="318" y1="606" x2="1164" y2="606" stroke="#f1e9e5"/>
+
+      <rect x="318" y="607" width="846" height="60" rx="10" fill="#fffdfc"/>
+      <circle cx="345" cy="637" r="17" fill="#eaf3ff"/><text x="345" y="642" text-anchor="middle" fill="#417cbd" font-size="10" font-weight="700">李</text>
+      <text x="371" y="632" fill="#3f2e28" font-size="11.5" font-weight="700">李秋月</text><text x="371" y="650" fill="#a58c82" font-size="9">136****8072</text>
+      <text x="525" y="641" fill="#6f5850" font-size="10.5">W04192</text>
+      <rect x="620" y="625" width="65" height="24" rx="12" fill="#fff1d9"/><text x="652" y="641" text-anchor="middle" fill="#bc7d18" font-size="9.5">行政部</text>
+      <text x="754" y="641" fill="#6f5850" font-size="10.5">管理员</text>
+      <rect x="854" y="625" width="61" height="24" rx="12" fill="#e7f7ed"/><circle cx="870" cy="637" r="3.5" fill="#39a264"/><text x="889" y="641" text-anchor="middle" fill="#348c59" font-size="9.5">启用</text>
+      <text x="1011" y="641" fill="#8d766d" font-size="9.5">昨天 16:42</text>
+      <text x="1094" y="641" fill="#e05a33" font-size="10">编辑</text><circle cx="1134" cy="637" r="13" fill="#faf5f2"/><text x="1134" y="641" text-anchor="middle" fill="#927a70" font-size="11">•••</text>
+      <line x1="318" y1="667" x2="1164" y2="667" stroke="#f1e9e5"/>
+
+      <rect x="318" y="668" width="846" height="60" rx="10" fill="#fff"/>
+      <circle cx="345" cy="698" r="17" fill="#eeeafd"/><text x="345" y="703" text-anchor="middle" fill="#7b62bc" font-size="10" font-weight="700">王</text>
+      <text x="371" y="693" fill="#3f2e28" font-size="11.5" font-weight="700">王志远</text><text x="371" y="711" fill="#a58c82" font-size="9">159****6153</text>
+      <text x="525" y="702" fill="#6f5850" font-size="10.5">W04076</text>
+      <rect x="620" y="686" width="65" height="24" rx="12" fill="#edf4ef"/><text x="652" y="702" text-anchor="middle" fill="#557b60" font-size="9.5">财务部</text>
+      <text x="754" y="702" fill="#6f5850" font-size="10.5">普通员工</text>
+      <rect x="854" y="686" width="61" height="24" rx="12" fill="#e7f7ed"/><circle cx="870" cy="698" r="3.5" fill="#39a264"/><text x="889" y="702" text-anchor="middle" fill="#348c59" font-size="9.5">启用</text>
+      <text x="1011" y="702" fill="#8d766d" font-size="9.5">07月15日</text>
+      <text x="1094" y="702" fill="#e05a33" font-size="10">编辑</text><circle cx="1134" cy="698" r="13" fill="#faf5f2"/><text x="1134" y="702" text-anchor="middle" fill="#927a70" font-size="11">•••</text>
+      <line x1="318" y1="728" x2="1164" y2="728" stroke="#f1e9e5"/>
+
+      <rect x="318" y="729" width="846" height="60" rx="10" fill="#fffdfc"/>
+      <circle cx="345" cy="759" r="17" fill="#e9f8ee"/><text x="345" y="764" text-anchor="middle" fill="#3b9560" font-size="10" font-weight="700">赵</text>
+      <text x="371" y="754" fill="#3f2e28" font-size="11.5" font-weight="700">赵雪梅</text><text x="371" y="772" fill="#a58c82" font-size="9">137****1190</text>
+      <text x="525" y="763" fill="#6f5850" font-size="10.5">W03951</text>
+      <rect x="620" y="747" width="65" height="24" rx="12" fill="#fff0e8"/><text x="652" y="763" text-anchor="middle" fill="#c6653f" font-size="9.5">市场部</text>
+      <text x="754" y="763" fill="#6f5850" font-size="10.5">普通员工</text>
+      <rect x="854" y="747" width="61" height="24" rx="12" fill="#fff1d8"/><circle cx="870" cy="759" r="3.5" fill="#d69225"/><text x="889" y="763" text-anchor="middle" fill="#bd7d18" font-size="9.5">待激活</text>
+      <text x="1011" y="763" fill="#8d766d" font-size="9.5">尚未登录</text>
+      <text x="1094" y="763" fill="#e05a33" font-size="10">编辑</text><circle cx="1134" cy="759" r="13" fill="#faf5f2"/><text x="1134" y="763" text-anchor="middle" fill="#927a70" font-size="11">•••</text>
+      <line x1="318" y1="789" x2="1164" y2="789" stroke="#f1e9e5"/>
+
+      <rect x="318" y="790" width="846" height="60" rx="10" fill="#fff"/>
+      <circle cx="345" cy="820" r="17" fill="#f1f1f1"/><text x="345" y="825" text-anchor="middle" fill="#858585" font-size="10" font-weight="700">周</text>
+      <text x="371" y="815" fill="#3f2e28" font-size="11.5" font-weight="700">周文斌</text><text x="371" y="833" fill="#a58c82" font-size="9">135****5066</text>
+      <text x="525" y="824" fill="#6f5850" font-size="10.5">W03724</text>
+      <rect x="620" y="808" width="65" height="24" rx="12" fill="#eaf3ff"/><text x="652" y="824" text-anchor="middle" fill="#3d78b8" font-size="9.5">技术部</text>
+      <text x="754" y="824" fill="#6f5850" font-size="10.5">普通员工</text>
+      <rect x="854" y="808" width="61" height="24" rx="12" fill="#f0f0f0"/><circle cx="870" cy="820" r="3.5" fill="#969696"/><text x="889" y="824" text-anchor="middle" fill="#777" font-size="9.5">停用</text>
+      <text x="1011" y="824" fill="#8d766d" font-size="9.5">06月28日</text>
+      <text x="1094" y="824" fill="#e05a33" font-size="10">编辑</text><circle cx="1134" cy="820" r="13" fill="#faf5f2"/><text x="1134" y="824" text-anchor="middle" fill="#927a70" font-size="11">•••</text>
+    </g>
+
+    <!-- Pagination -->
+    <text x="318" y="882" fill="#a18a80" font-size="10">显示 1–5 条，共 196 条</text>
+    <rect x="997" y="860" width="30" height="30" rx="9" fill="#faf6f3"/><path d="M1011 870 l-5 5 5 5" fill="none" stroke="#a98f84" stroke-width="1.4"/>
+    <rect x="1035" y="860" width="30" height="30" rx="9" fill="url(#brand)"/><text x="1050" y="880" text-anchor="middle" fill="#fff" font-size="10">1</text>
+    <rect x="1073" y="860" width="30" height="30" rx="9" fill="#faf6f3"/><text x="1088" y="880" text-anchor="middle" fill="#80665c" font-size="10">2</text>
+    <rect x="1111" y="860" width="30" height="30" rx="9" fill="#faf6f3"/><path d="M1125 870 l5 5-5 5" fill="none" stroke="#a98f84" stroke-width="1.4"/>
+  </g>
+
+  <!-- Mobile frame -->
+  <rect x="1270" y="98" width="304" height="834" rx="47" fill="#392823" filter="url(#shadow)"/>
+  <rect x="1284" y="112" width="276" height="806" rx="34" fill="#faf7f5"/>
+  <g clip-path="url(#phoneClip)" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <rect x="1284" y="112" width="276" height="86" fill="#fff"/>
+    <rect x="1302" y="143" width="102" height="35" rx="8" fill="#fff"/>
+    <image x="1307" y="150" width="92" height="22" preserveAspectRatio="xMidYMid meet" href="../../public/logo.png"/>
+    <circle cx="1526" cy="159" r="16" fill="#f26538"/><text x="1526" y="164" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">管</text>
+    <path d="M1490 153 h14 M1490 159 h14 M1490 165 h14" stroke="#745a50" stroke-width="1.7" stroke-linecap="round"/>
+
+    <text x="1304" y="239" fill="#34251f" font-size="23" font-weight="700">用户管理</text>
+    <text x="1304" y="263" fill="#a1887e" font-size="10">共 196 名用户，191 个账号已启用</text>
+    <rect x="1480" y="218" width="56" height="38" rx="12" fill="url(#brand)"/>
+    <path d="M1496 237 h10 M1501 232 v10" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="1512" y="241" fill="#fff" font-size="9.5">新增</text>
+
+    <rect x="1304" y="287" width="232" height="42" rx="13" fill="#fff" stroke="#eaded8"/>
+    <circle cx="1328" cy="308" r="6" fill="none" stroke="#b49c92" stroke-width="1.4"/><path d="M1332 312 l5 5" stroke="#b49c92" stroke-width="1.4"/>
+    <text x="1345" y="312" fill="#b49c92" font-size="10">搜索姓名、工号或手机号</text>
+
+    <rect x="1304" y="343" width="108" height="36" rx="11" fill="#fff" stroke="#eaded8"/>
+    <text x="1321" y="366" fill="#765e55" font-size="10">全部部门</text><path d="M1392 356 l5 5 5-5" fill="none" stroke="#a98f84" stroke-width="1.3"/>
+    <rect x="1422" y="343" width="114" height="36" rx="11" fill="#fff" stroke="#eaded8"/>
+    <text x="1439" y="366" fill="#765e55" font-size="10">全部状态</text><path d="M1516 356 l5 5 5-5" fill="none" stroke="#a98f84" stroke-width="1.3"/>
+
+    <!-- Mobile user cards -->
+    <g filter="url(#softShadow)">
+      <rect x="1304" y="397" width="232" height="128" rx="17" fill="#fff"/>
+      <rect x="1304" y="539" width="232" height="128" rx="17" fill="#fff"/>
+      <rect x="1304" y="681" width="232" height="128" rx="17" fill="#fff"/>
+    </g>
+
+    <circle cx="1334" cy="429" r="18" fill="#fff0e9"/><text x="1334" y="434" text-anchor="middle" fill="#e35b34" font-size="10" font-weight="700">陈</text>
+    <text x="1363" y="426" fill="#3f2e28" font-size="12" font-weight="700">陈小明</text><text x="1363" y="445" fill="#a38b81" font-size="9">W04318 · 技术部</text>
+    <rect x="1477" y="416" width="43" height="22" rx="11" fill="#e7f7ed"/><circle cx="1488" cy="427" r="3" fill="#39a264"/><text x="1505" y="431" text-anchor="middle" fill="#348c59" font-size="8.5">启用</text>
+    <line x1="1320" y1="462" x2="1520" y2="462" stroke="#f1e9e5"/>
+    <text x="1320" y="486" fill="#a28b81" font-size="8.5">角色</text><text x="1354" y="486" fill="#69534a" font-size="9.5">普通员工</text>
+    <text x="1320" y="507" fill="#a28b81" font-size="8.5">最近登录</text><text x="1371" y="507" fill="#69534a" font-size="9.5">今天 09:28</text>
+    <text x="1492" y="496" fill="#df5a33" font-size="10.5">编辑</text><circle cx="1520" cy="492" r="12" fill="#faf5f2"/><text x="1520" y="496" text-anchor="middle" fill="#917970" font-size="10">•••</text>
+
+    <circle cx="1334" cy="571" r="18" fill="#eaf3ff"/><text x="1334" y="576" text-anchor="middle" fill="#417cbd" font-size="10" font-weight="700">李</text>
+    <text x="1363" y="568" fill="#3f2e28" font-size="12" font-weight="700">李秋月</text><text x="1363" y="587" fill="#a38b81" font-size="9">W04192 · 行政部</text>
+    <rect x="1477" y="558" width="43" height="22" rx="11" fill="#e7f7ed"/><circle cx="1488" cy="569" r="3" fill="#39a264"/><text x="1505" y="573" text-anchor="middle" fill="#348c59" font-size="8.5">启用</text>
+    <line x1="1320" y1="604" x2="1520" y2="604" stroke="#f1e9e5"/>
+    <text x="1320" y="628" fill="#a28b81" font-size="8.5">角色</text><text x="1354" y="628" fill="#69534a" font-size="9.5">管理员</text>
+    <text x="1320" y="649" fill="#a28b81" font-size="8.5">最近登录</text><text x="1371" y="649" fill="#69534a" font-size="9.5">昨天 16:42</text>
+    <text x="1492" y="638" fill="#df5a33" font-size="10.5">编辑</text><circle cx="1520" cy="634" r="12" fill="#faf5f2"/><text x="1520" y="638" text-anchor="middle" fill="#917970" font-size="10">•••</text>
+
+    <circle cx="1334" cy="713" r="18" fill="#e9f8ee"/><text x="1334" y="718" text-anchor="middle" fill="#3b9560" font-size="10" font-weight="700">赵</text>
+    <text x="1363" y="710" fill="#3f2e28" font-size="12" font-weight="700">赵雪梅</text><text x="1363" y="729" fill="#a38b81" font-size="9">W03951 · 市场部</text>
+    <rect x="1468" y="700" width="52" height="22" rx="11" fill="#fff1d8"/><circle cx="1480" cy="711" r="3" fill="#d69225"/><text x="1504" y="715" text-anchor="middle" fill="#bd7d18" font-size="8.5">待激活</text>
+    <line x1="1320" y1="746" x2="1520" y2="746" stroke="#f1e9e5"/>
+    <text x="1320" y="770" fill="#a28b81" font-size="8.5">角色</text><text x="1354" y="770" fill="#69534a" font-size="9.5">普通员工</text>
+    <text x="1320" y="791" fill="#a28b81" font-size="8.5">最近登录</text><text x="1371" y="791" fill="#69534a" font-size="9.5">尚未登录</text>
+    <text x="1492" y="780" fill="#df5a33" font-size="10.5">编辑</text><circle cx="1520" cy="776" r="12" fill="#faf5f2"/><text x="1520" y="780" text-anchor="middle" fill="#917970" font-size="10">•••</text>
+
+    <!-- Mobile bottom navigation -->
+    <rect x="1284" y="836" width="276" height="82" fill="#fff"/>
+    <line x1="1284" y1="836" x2="1560" y2="836" stroke="#eee5e1"/>
+    <circle cx="1324" cy="862" r="10" fill="#f2eeeb"/><path d="M1319 862 h10 M1324 857 v10" stroke="#927b71" stroke-width="1.3"/>
+    <text x="1324" y="888" text-anchor="middle" fill="#8f786e" font-size="8.5">工作台</text>
+    <circle cx="1390" cy="862" r="10" fill="#f2eeeb"/><path d="M1385 859 h10 v8 h-10Z" fill="none" stroke="#927b71" stroke-width="1.3"/>
+    <text x="1390" y="888" text-anchor="middle" fill="#8f786e" font-size="8.5">菜单</text>
+    <circle cx="1457" cy="862" r="14" fill="#fff0e9"/><circle cx="1457" cy="859" r="3" fill="none" stroke="#eb5d35" stroke-width="1.4"/><path d="M1451 868 q6-9 12 0" fill="none" stroke="#eb5d35" stroke-width="1.4"/>
+    <text x="1457" y="888" text-anchor="middle" fill="#e15932" font-size="8.5" font-weight="700">用户</text>
+    <circle cx="1524" cy="862" r="10" fill="#f2eeeb"/><circle cx="1524" cy="862" r="4" fill="none" stroke="#927b71" stroke-width="1.3"/>
+    <text x="1524" y="888" text-anchor="middle" fill="#8f786e" font-size="8.5">更多</text>
+  </g>
+  <rect x="1370" y="123" width="104" height="20" rx="10" fill="#392823"/>
+  <rect x="1387" y="895" width="70" height="5" rx="2.5" fill="#392823" opacity="0.24"/>
+
+  <rect x="1280" y="950" width="284" height="32" rx="16" fill="#fff" stroke="#eadbd4"/>
+  <circle cx="1300" cy="966" r="5" fill="#f05b2f"/>
+  <text x="1313" y="970" fill="#856a60" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="10.5">手机端保留完整管理能力，列表自动转为卡片</text>
+</svg>

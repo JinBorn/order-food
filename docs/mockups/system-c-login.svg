@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8f2"/>
+      <stop offset="0.52" stop-color="#fff3ec"/>
+      <stop offset="1" stop-color="#f2f7ff"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6b18"/>
+      <stop offset="0.56" stop-color="#f4511e"/>
+      <stop offset="1" stop-color="#dc3d28"/>
+    </linearGradient>
+    <linearGradient id="brandSoft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#ffe8dc"/>
+    </linearGradient>
+    <linearGradient id="phoneBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf6"/>
+      <stop offset="1" stop-color="#fff2ea"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#8d4a31" flood-opacity="0.15"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#8d4a31" flood-opacity="0.11"/>
+    </filter>
+    <clipPath id="desktopClip"><rect x="54" y="84" width="1082" height="832" rx="30"/></clipPath>
+    <clipPath id="phoneClip"><rect x="1216" y="125" width="276" height="750" rx="34"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#canvas)"/>
+  <circle cx="90" cy="90" r="155" fill="#ffeadf" opacity="0.72"/>
+  <circle cx="1510" cy="930" r="220" fill="#e8f1ff" opacity="0.75"/>
+  <path d="M1240 28 C1390 62 1450 8 1600 54 L1600 0 L1240 0Z" fill="#fff" opacity="0.68"/>
+
+  <text x="54" y="48" fill="#3a2923" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700">系统整体 UI · 方案 C</text>
+  <text x="312" y="48" fill="#9a776a" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13">品牌登录入口 · 暖橙强调 · PC / 手机自适应</text>
+
+  <!-- Desktop login -->
+  <rect x="54" y="84" width="1082" height="832" rx="30" fill="#ffffff" filter="url(#shadow)"/>
+  <g clip-path="url(#desktopClip)">
+    <rect x="54" y="84" width="584" height="832" fill="url(#brand)"/>
+    <circle cx="198" cy="790" r="214" fill="#ffffff" opacity="0.055"/>
+    <circle cx="602" cy="144" r="184" fill="#ffffff" opacity="0.06"/>
+    <path d="M54 664 C178 584 282 602 374 684 C462 764 548 770 638 716 L638 916 L54 916Z" fill="#a72f25" opacity="0.18"/>
+    <path d="M54 720 C192 634 314 696 400 764 C488 834 568 816 638 768 L638 916 L54 916Z" fill="#ffb36b" opacity="0.18"/>
+    <g opacity="0.17" fill="none" stroke="#fff" stroke-width="2">
+      <path d="M92 560 C180 494 280 498 366 568 S532 646 624 574"/>
+      <path d="M86 602 C178 536 282 538 370 608 S536 680 628 614"/>
+    </g>
+
+    <rect x="110" y="136" width="340" height="114" rx="18" fill="#fff" opacity="0.98" filter="url(#softShadow)"/>
+    <image x="128" y="153" width="304" height="80" preserveAspectRatio="xMidYMid meet" xlink:href="../../public/logo.png" href="../../public/logo.png"/>
+    <text x="110" y="333" fill="#fff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="700">让内部协作更简单</text>
+    <text x="110" y="377" fill="#ffe9dd" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17">统一管理用户、菜单与员工点餐</text>
+    <text x="110" y="406" fill="#ffe9dd" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17">清晰、快捷，随时随地都能使用</text>
+
+    <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+      <rect x="110" y="474" width="392" height="76" rx="18" fill="#fff" opacity="0.13" stroke="#fff" stroke-opacity="0.18"/>
+      <circle cx="150" cy="512" r="20" fill="#fff" opacity="0.18"/>
+      <path d="M142 512 h16 M150 504 v16" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="184" y="504" fill="#fff" font-size="14" font-weight="700">一套入口</text>
+      <text x="184" y="529" fill="#ffe9dd" font-size="12">办公管理与员工服务集中处理</text>
+
+      <rect x="110" y="566" width="392" height="76" rx="18" fill="#fff" opacity="0.13" stroke="#fff" stroke-opacity="0.18"/>
+      <circle cx="150" cy="604" r="20" fill="#fff" opacity="0.18"/>
+      <rect x="143" y="596" width="14" height="16" rx="3" fill="none" stroke="#fff" stroke-width="2"/>
+      <circle cx="150" cy="612" r="1.5" fill="#fff"/>
+      <text x="184" y="596" fill="#fff" font-size="14" font-weight="700">多端一致</text>
+      <text x="184" y="621" fill="#ffe9dd" font-size="12">电脑高效办公，手机随时处理</text>
+    </g>
+
+    <text x="110" y="858" fill="#ffd8c5" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12">43W OA · 企业内部系统</text>
+
+    <!-- Login form -->
+    <rect x="638" y="84" width="498" height="832" fill="#fffdfb"/>
+    <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+      <text x="718" y="196" fill="#ad8272" font-size="13" letter-spacing="2">WELCOME BACK</text>
+      <text x="718" y="242" fill="#34251f" font-size="32" font-weight="700">欢迎登录</text>
+      <text x="718" y="276" fill="#9a7d72" font-size="14">使用您的内部账号继续访问系统</text>
+
+      <text x="718" y="344" fill="#5a443c" font-size="13" font-weight="700">账号</text>
+      <rect x="718" y="362" width="338" height="54" rx="14" fill="#fff" stroke="#ead9d0" stroke-width="1.5"/>
+      <circle cx="746" cy="389" r="10" fill="#fff1e9"/>
+      <circle cx="746" cy="386" r="3.5" fill="none" stroke="#e75b32" stroke-width="1.7"/>
+      <path d="M740 394 C742 390 750 390 752 394" fill="none" stroke="#e75b32" stroke-width="1.7" stroke-linecap="round"/>
+      <text x="770" y="394" fill="#baa39a" font-size="13">请输入工号或用户名</text>
+
+      <text x="718" y="462" fill="#5a443c" font-size="13" font-weight="700">密码</text>
+      <rect x="718" y="480" width="338" height="54" rx="14" fill="#fff" stroke="#e75b32" stroke-width="1.6"/>
+      <circle cx="746" cy="507" r="10" fill="#fff1e9"/>
+      <rect x="742" y="504" width="8" height="7" rx="2" fill="none" stroke="#e75b32" stroke-width="1.6"/>
+      <path d="M744 504 v-3 a2 2 0 0 1 4 0 v3" fill="none" stroke="#e75b32" stroke-width="1.6"/>
+      <circle cx="772" cy="507" r="2.2" fill="#6d534a"/><circle cx="784" cy="507" r="2.2" fill="#6d534a"/><circle cx="796" cy="507" r="2.2" fill="#6d534a"/><circle cx="808" cy="507" r="2.2" fill="#6d534a"/><circle cx="820" cy="507" r="2.2" fill="#6d534a"/><circle cx="832" cy="507" r="2.2" fill="#6d534a"/>
+      <path d="M1026 503 q8 8 16 0 q-8-8-16 0Z" fill="none" stroke="#ad958b" stroke-width="1.5"/>
+      <circle cx="1034" cy="503" r="2" fill="#ad958b"/>
+
+      <rect x="718" y="562" width="17" height="17" rx="5" fill="#f05a2d"/>
+      <path d="M722 570 l3 3 6-7" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="744" y="575" fill="#745c53" font-size="12">记住登录状态</text>
+      <text x="997" y="575" text-anchor="end" fill="#e4562e" font-size="12">忘记密码？</text>
+
+      <rect x="718" y="614" width="338" height="56" rx="16" fill="url(#brand)" filter="url(#softShadow)"/>
+      <text x="887" y="649" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">登 录</text>
+      <path d="M955 642 h22 M970 636 l7 6-7 6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="718" y="710" width="338" height="72" rx="16" fill="url(#brandSoft)"/>
+      <circle cx="752" cy="746" r="18" fill="#fff"/>
+      <path d="M746 746 h12 M752 740 v12" stroke="#ef6337" stroke-width="2" stroke-linecap="round"/>
+      <text x="780" y="739" fill="#62473d" font-size="13" font-weight="700">首次使用？</text>
+      <text x="780" y="761" fill="#9c7769" font-size="11">账号由系统管理员统一开通</text>
+
+      <text x="887" y="852" text-anchor="middle" fill="#b39c92" font-size="11">如需帮助，请联系系统管理员</text>
+    </g>
+  </g>
+
+  <!-- Mobile preview -->
+  <rect x="1202" y="111" width="304" height="778" rx="47" fill="#392823" filter="url(#shadow)"/>
+  <rect x="1216" y="125" width="276" height="750" rx="34" fill="url(#phoneBg)"/>
+  <g clip-path="url(#phoneClip)" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <rect x="1216" y="125" width="276" height="244" fill="url(#brand)"/>
+    <circle cx="1450" cy="162" r="92" fill="#fff" opacity="0.07"/>
+    <circle cx="1238" cy="350" r="112" fill="#fff" opacity="0.06"/>
+    <rect x="1265" y="164" width="178" height="62" rx="13" fill="#fff" opacity="0.98"/>
+    <image x="1276" y="177" width="156" height="38" preserveAspectRatio="xMidYMid meet" xlink:href="../../public/logo.png" href="../../public/logo.png"/>
+    <text x="1354" y="274" text-anchor="middle" fill="#fff" font-size="23" font-weight="700">欢迎回来</text>
+    <text x="1354" y="302" text-anchor="middle" fill="#ffe8dd" font-size="11">登录后继续使用内部办公服务</text>
+
+    <rect x="1238" y="332" width="232" height="468" rx="26" fill="#fff" filter="url(#softShadow)"/>
+    <text x="1264" y="383" fill="#382923" font-size="21" font-weight="700">账号登录</text>
+    <text x="1264" y="406" fill="#a08378" font-size="10.5">请输入您的内部账号与密码</text>
+    <text x="1264" y="450" fill="#655047" font-size="11" font-weight="700">账号</text>
+    <rect x="1264" y="464" width="180" height="46" rx="12" fill="#fffaf7" stroke="#ecdcd4"/>
+    <circle cx="1285" cy="487" r="8" fill="#fff0e8"/>
+    <circle cx="1285" cy="484" r="2.8" fill="none" stroke="#e75b32" stroke-width="1.4"/>
+    <path d="M1280 491 C1282 488 1288 488 1290 491" fill="none" stroke="#e75b32" stroke-width="1.4"/>
+    <text x="1302" y="491" fill="#b6a099" font-size="10">工号或用户名</text>
+
+    <text x="1264" y="546" fill="#655047" font-size="11" font-weight="700">密码</text>
+    <rect x="1264" y="560" width="180" height="46" rx="12" fill="#fffaf7" stroke="#ecdcd4"/>
+    <circle cx="1285" cy="583" r="8" fill="#fff0e8"/>
+    <rect x="1282" y="581" width="6" height="6" rx="1.5" fill="none" stroke="#e75b32" stroke-width="1.3"/>
+    <path d="M1283.5 581 v-2.5 a1.5 1.5 0 0 1 3 0 v2.5" fill="none" stroke="#e75b32" stroke-width="1.3"/>
+    <circle cx="1306" cy="583" r="1.8" fill="#74594f"/><circle cx="1316" cy="583" r="1.8" fill="#74594f"/><circle cx="1326" cy="583" r="1.8" fill="#74594f"/><circle cx="1336" cy="583" r="1.8" fill="#74594f"/>
+
+    <rect x="1264" y="634" width="180" height="48" rx="14" fill="url(#brand)"/>
+    <text x="1354" y="664" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">登 录</text>
+    <rect x="1264" y="710" width="180" height="54" rx="13" fill="#fff5ef"/>
+    <text x="1354" y="733" text-anchor="middle" fill="#76584d" font-size="10.5" font-weight="700">首次使用？</text>
+    <text x="1354" y="750" text-anchor="middle" fill="#a78375" font-size="9">请联系管理员开通账号</text>
+  </g>
+  <rect x="1302" y="137" width="104" height="20" rx="10" fill="#392823"/>
+  <rect x="1319" y="850" width="70" height="5" rx="2.5" fill="#392823" opacity="0.25"/>
+
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <rect x="1188" y="912" width="332" height="42" rx="21" fill="#fff" stroke="#efdcd2"/>
+    <circle cx="1215" cy="933" r="7" fill="#f05a2d"/>
+    <text x="1232" y="938" fill="#80655b" font-size="12">手机端保持同一品牌体验，表单单列且触控友好</text>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#6f4936" flood-opacity=".11"/></filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#7d5140" flood-opacity=".08"/></filter>
+    <style>
+      text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}.h1{font-size:25px;font-weight:700;fill:#2f241f}.h2{font-size:16px;font-weight:700;fill:#3d2d26}.body{font-size:12px;fill:#6f5b52}.muted{font-size:10px;fill:#9b8176}.tiny{font-size:9px;fill:#9b8176}.orange{fill:#ff5a00}.green{fill:#2f9d69}.amber{fill:#d99a22}.blue{fill:#3b82c4}
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="#fff8f3"/>
+  <text x="40" y="44" class="h1">方案 A · 周卡片总览</text>
+  <text x="40" y="70" class="body">先看完整一周，再在底部展开单餐编辑 · 适合快速掌握每天完成状态</text>
+
+  <!-- desktop -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="98" width="1160" height="850" rx="28" fill="#f8f6f3"/>
+    <rect x="40" y="98" width="1160" height="76" rx="28" fill="#fff"/>
+    <rect x="40" y="146" width="1160" height="28" fill="#fff"/>
+  </g>
+  <image href="../../public/logo.png" x="68" y="116" width="138" height="43" preserveAspectRatio="xMidYMid meet"/>
+  <text x="226" y="143" class="muted">员工点餐系统</text>
+  <rect x="344" y="114" width="82" height="42" rx="21" fill="#fff1e8"/><text x="385" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#ff5a00">点餐</text>
+  <text x="466" y="140" class="body">点餐记录</text><text x="560" y="140" class="body">个人中心</text>
+  <circle cx="1148" cy="135" r="20" fill="#fff1e8"/><text x="1148" y="140" text-anchor="middle" font-size="11" fill="#ff5a00">张</text>
+
+  <text x="70" y="214" class="h1">三周点餐</text><text x="70" y="238" class="body">整周浏览，单餐独立确认</text>
+  <rect x="682" y="194" width="488" height="48" rx="24" fill="#fff" stroke="#eadbd4"/>
+  <text x="760" y="223" text-anchor="middle" class="body">本周</text><rect x="842" y="200" width="150" height="36" rx="18" fill="#ff5a00"/><text x="917" y="223" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">下周 · 7/27—8/2</text><text x="1085" y="223" text-anchor="middle" class="body">下下周</text>
+  <rect x="70" y="260" width="1100" height="52" rx="15" fill="#fff7e8" stroke="#f2d39b"/><circle cx="94" cy="286" r="12" fill="#f2ad35"/><text x="94" y="290" text-anchor="middle" font-size="10" fill="#fff">!</text><text x="116" y="282" font-size="11" font-weight="700" fill="#6b4b29">当前最早截止：7月26日 周日 16:00</text><text x="116" y="299" class="tiny">本周未来餐次只要未截止仍可修改；每餐独立保存</text>
+
+  <!-- seven day cards -->
+  <g>
+    <rect x="70" y="334" width="146" height="258" rx="18" fill="#fff" stroke="#ff9b70" stroke-width="2" filter="url(#soft)"/>
+    <rect x="70" y="334" width="146" height="56" rx="18" fill="#fff1e8"/><text x="84" y="358" class="h2">周一</text><text x="84" y="377" class="muted">07月27日</text><circle cx="198" cy="358" r="5" fill="#ff5a00"/>
+    <rect x="82" y="402" width="122" height="48" rx="12" fill="#f7f5f2"/><text x="94" y="422" class="body">早餐</text><text x="94" y="439" class="tiny">未发布</text><circle cx="190" cy="426" r="5" fill="#b7aaa4"/>
+    <rect x="82" y="458" width="122" height="56" rx="12" fill="#eaf7ef" stroke="#8bd0a5"/><text x="94" y="480" class="h2">午餐</text><text x="94" y="499" font-size="9" fill="#2f9d69">已点 · 4/4</text><circle cx="190" cy="486" r="8" fill="#2f9d69"/><text x="190" y="489" text-anchor="middle" font-size="8" fill="#fff">✓</text>
+    <rect x="82" y="522" width="122" height="48" rx="12" fill="#fff7e8"/><text x="94" y="542" class="body">晚餐</text><text x="94" y="559" font-size="9" fill="#d99a22">待选择</text><circle cx="190" cy="546" r="5" fill="#d99a22"/>
+  </g>
+  <g transform="translate(156,0)"><rect x="70" y="334" width="146" height="258" rx="18" fill="#fff" stroke="#eadbd4"/><text x="84" y="358" class="h2">周二</text><text x="84" y="377" class="muted">07月28日</text><rect x="82" y="402" width="122" height="48" rx="12" fill="#f7f5f2"/><text x="94" y="429" class="body">早餐 · 不供餐</text><rect x="82" y="458" width="122" height="56" rx="12" fill="#fff7e8"/><text x="94" y="480" class="h2">午餐</text><text x="94" y="499" font-size="9" fill="#d99a22">待选择</text><rect x="82" y="522" width="122" height="48" rx="12" fill="#edf4fb"/><text x="94" y="542" class="body">晚餐</text><text x="94" y="559" font-size="9" fill="#3b82c4">菜单已发布</text></g>
+  <g transform="translate(312,0)"><rect x="70" y="334" width="146" height="258" rx="18" fill="#fff" stroke="#eadbd4"/><text x="84" y="358" class="h2">周三</text><text x="84" y="377" class="muted">07月29日</text><rect x="82" y="402" width="122" height="48" rx="12" fill="#eaf7ef"/><text x="94" y="429" class="body">早餐 · 已点</text><rect x="82" y="458" width="122" height="56" rx="12" fill="#fff1e8"/><text x="94" y="480" class="h2">午餐</text><text x="94" y="499" font-size="9" fill="#ff5a00">菜单已更新</text><rect x="82" y="522" width="122" height="48" rx="12" fill="#f7f5f2"/><text x="94" y="549" class="body">晚餐 · 未发布</text></g>
+  <g transform="translate(468,0)"><rect x="70" y="334" width="146" height="258" rx="18" fill="#fff" stroke="#eadbd4"/><text x="84" y="358" class="h2">周四</text><text x="84" y="377" class="muted">07月30日</text><rect x="82" y="402" width="122" height="48" rx="12" fill="#edf4fb"/><text x="94" y="429" class="body">早餐 · 可点</text><rect x="82" y="458" width="122" height="56" rx="12" fill="#eaf7ef"/><text x="94" y="480" class="h2">午餐</text><text x="94" y="499" font-size="9" fill="#2f9d69">已点 · 3/3</text><rect x="82" y="522" width="122" height="48" rx="12" fill="#fff7e8"/><text x="94" y="549" class="body">晚餐 · 待选择</text></g>
+  <g transform="translate(624,0)"><rect x="70" y="334" width="146" height="258" rx="18" fill="#fff" stroke="#eadbd4"/><text x="84" y="358" class="h2">周五</text><text x="84" y="377" class="muted">07月31日</text><rect x="82" y="402" width="122" height="48" rx="12" fill="#f7f5f2"/><text x="94" y="429" class="body">早餐 · 未发布</text><rect x="82" y="458" width="122" height="56" rx="12" fill="#fff7e8"/><text x="94" y="480" class="h2">午餐</text><text x="94" y="499" font-size="9" fill="#d99a22">待选择</text><rect x="82" y="522" width="122" height="48" rx="12" fill="#edf4fb"/><text x="94" y="549" class="body">晚餐 · 可点</text></g>
+  <g transform="translate(780,0)"><rect x="70" y="334" width="146" height="258" rx="18" fill="#fff" stroke="#eadbd4"/><text x="84" y="358" class="h2">周六</text><text x="84" y="377" class="muted">08月01日</text><rect x="82" y="402" width="122" height="48" rx="12" fill="#f7f5f2"/><text x="94" y="429" class="body">早餐 · 不供餐</text><rect x="82" y="458" width="122" height="56" rx="12" fill="#edf4fb"/><text x="94" y="480" class="h2">午餐</text><text x="94" y="499" font-size="9" fill="#3b82c4">菜单已发布</text><rect x="82" y="522" width="122" height="48" rx="12" fill="#f7f5f2"/><text x="94" y="549" class="body">晚餐 · 不供餐</text></g>
+  <g transform="translate(936,0)"><rect x="70" y="334" width="146" height="258" rx="18" fill="#fff" stroke="#eadbd4"/><text x="84" y="358" class="h2">周日</text><text x="84" y="377" class="muted">08月02日</text><rect x="82" y="402" width="122" height="48" rx="12" fill="#f7f5f2"/><text x="94" y="429" class="body">早餐 · 不供餐</text><rect x="82" y="458" width="122" height="56" rx="12" fill="#f7f5f2"/><text x="94" y="487" class="body">午餐 · 不供餐</text><rect x="82" y="522" width="122" height="48" rx="12" fill="#f7f5f2"/><text x="94" y="549" class="body">晚餐 · 不供餐</text></g>
+
+  <!-- expanded editor -->
+  <rect x="70" y="616" width="1100" height="300" rx="22" fill="#fff" filter="url(#soft)"/>
+  <text x="94" y="650" class="h2">周一 · 午餐</text><text x="94" y="671" class="muted">截止 7月26日 周日 16:00</text>
+  <text x="94" y="704" class="body" font-weight="700">供应商</text><rect x="94" y="718" width="220" height="58" rx="14" fill="#fff1e8" stroke="#ff7e48"/><text x="116" y="744" class="h2">正宗隆江猪脚饭</text><text x="116" y="763" class="tiny">主菜 1 + 2 荤 + 1 素</text><circle cx="292" cy="747" r="10" fill="#ff5a00"/><text x="292" y="751" text-anchor="middle" font-size="9" fill="#fff">✓</text>
+  <text x="344" y="704" class="body" font-weight="700">选择菜品</text><text x="650" y="704" font-size="10" fill="#2f9d69">已选 4 / 4</text>
+  <rect x="344" y="718" width="130" height="44" rx="12" fill="#eaf7ef" stroke="#62ba82"/><text x="409" y="745" text-anchor="middle" class="body">隆江猪脚 ✓</text><rect x="484" y="718" width="130" height="44" rx="12" fill="#fff" stroke="#eadbd4"/><text x="549" y="745" text-anchor="middle" class="body">香菇滑鸡</text><rect x="624" y="718" width="130" height="44" rx="12" fill="#eaf7ef" stroke="#62ba82"/><text x="689" y="745" text-anchor="middle" class="body">红烧肉 ✓</text><rect x="764" y="718" width="130" height="44" rx="12" fill="#eaf7ef" stroke="#62ba82"/><text x="829" y="745" text-anchor="middle" class="body">青椒肉丝 ✓</text>
+  <rect x="344" y="774" width="130" height="44" rx="12" fill="#eaf7ef" stroke="#62ba82"/><text x="409" y="801" text-anchor="middle" class="body">蒜蓉时蔬 ✓</text><rect x="484" y="774" width="130" height="44" rx="12" fill="#fff" stroke="#eadbd4"/><text x="549" y="801" text-anchor="middle" class="body">地三鲜</text>
+  <rect x="930" y="704" width="210" height="136" rx="16" fill="#fff8f3"/><text x="950" y="730" class="body" font-weight="700">本次选择</text><text x="950" y="756" class="muted">正宗隆江猪脚饭</text><text x="950" y="781" class="tiny">隆江猪脚、红烧肉</text><text x="950" y="799" class="tiny">青椒肉丝、蒜蓉时蔬</text><rect x="950" y="814" width="170" height="42" rx="14" fill="#ff5a00"/><text x="1035" y="840" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">保存本餐</text>
+  <text x="94" y="884" class="muted">布局特点：一眼看到 21 个餐次状态，选中餐次后在同页下方展开，不离开周视图。</text>
+
+  <!-- mobile -->
+  <g filter="url(#shadow)"><rect x="1240" y="98" width="320" height="850" rx="42" fill="#fff"/><rect x="1252" y="112" width="296" height="824" rx="32" fill="#fffaf7"/></g>
+  <rect x="1270" y="134" width="42" height="30" rx="9" fill="#ff5a00"/><text x="1291" y="155" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">43</text><text x="1322" y="154" class="h2">点餐系统</text><circle cx="1518" cy="149" r="17" fill="#fff1e8"/><text x="1518" y="154" text-anchor="middle" font-size="10" fill="#ff5a00">张</text>
+  <text x="1270" y="206" font-size="22" font-weight="700" fill="#2f241f">下周点餐</text><text x="1270" y="226" class="muted">整周卡片 · 单餐展开</text>
+  <rect x="1270" y="246" width="260" height="38" rx="19" fill="#fff" stroke="#eadbd4"/><text x="1314" y="270" class="tiny">本周</text><rect x="1350" y="251" width="92" height="28" rx="14" fill="#ff5a00"/><text x="1396" y="270" text-anchor="middle" font-size="9" fill="#fff">下周</text><text x="1483" y="270" class="tiny">下下周</text>
+  <rect x="1270" y="300" width="260" height="70" rx="16" fill="#fff" stroke="#ff9b70"/><text x="1286" y="324" class="h2">周一 · 07/27</text><text x="1286" y="345" class="tiny">早餐未发布 · 午餐已点 · 晚餐待选</text><circle cx="1508" cy="335" r="8" fill="#ff5a00"/><text x="1508" y="339" text-anchor="middle" font-size="10" fill="#fff">⌄</text>
+  <rect x="1278" y="380" width="244" height="56" rx="14" fill="#eaf7ef"/><text x="1294" y="403" class="h2">午餐 · 已选 4/4</text><text x="1294" y="422" class="tiny">正宗隆江猪脚饭 · 截止周日 16:00</text>
+  <text x="1278" y="464" class="body" font-weight="700">供应商</text><rect x="1278" y="478" width="244" height="54" rx="14" fill="#fff1e8" stroke="#ff7e48"/><text x="1294" y="501" class="h2">正宗隆江猪脚饭</text><text x="1294" y="519" class="tiny">主菜 1 + 2 荤 + 1 素</text>
+  <text x="1278" y="560" class="body" font-weight="700">菜品</text><rect x="1278" y="574" width="116" height="42" rx="12" fill="#eaf7ef" stroke="#62ba82"/><text x="1336" y="600" text-anchor="middle" class="tiny">隆江猪脚 ✓</text><rect x="1406" y="574" width="116" height="42" rx="12" fill="#eaf7ef" stroke="#62ba82"/><text x="1464" y="600" text-anchor="middle" class="tiny">红烧肉 ✓</text><rect x="1278" y="626" width="116" height="42" rx="12" fill="#eaf7ef" stroke="#62ba82"/><text x="1336" y="652" text-anchor="middle" class="tiny">青椒肉丝 ✓</text><rect x="1406" y="626" width="116" height="42" rx="12" fill="#eaf7ef" stroke="#62ba82"/><text x="1464" y="652" text-anchor="middle" class="tiny">蒜蓉时蔬 ✓</text>
+  <rect x="1270" y="764" width="260" height="58" fill="#fff"/><text x="1284" y="786" class="tiny">已选 4/4 · 满足规则</text><rect x="1390" y="772" width="128" height="42" rx="15" fill="#ff5a00"/><text x="1454" y="798" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">保存本餐</text>
+  <rect x="1252" y="864" width="296" height="72" fill="#fff"/><text x="1300" y="902" text-anchor="middle" font-size="10" fill="#ff5a00">▱ 点餐</text><text x="1400" y="902" text-anchor="middle" class="tiny">▤ 记录</text><text x="1500" y="902" text-anchor="middle" class="tiny">○ 我的</text>
+</svg>

@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#102b3f"/><stop offset="1" stop-color="#17465a"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14b8a6"/><stop offset="1" stop-color="#2f80ed"/></linearGradient>
+    <linearGradient id="soft" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#effcf9"/><stop offset="1" stop-color="#eef6ff"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="13" flood-color="#18384d" flood-opacity=".12"/></filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#edf3f7"/>
+  <text x="48" y="54" fill="#173247" font-size="25" font-weight="700">系统整体 UI 方案 D</text>
+  <text x="48" y="82" fill="#718493" font-size="14">清爽专业 · 蓝绿中性色 · 桌面侧栏 + 手机底部导航</text>
+
+  <!-- desktop frame -->
+  <rect x="48" y="112" width="1160" height="828" rx="24" fill="#f8fbfd" filter="url(#shadow)"/>
+  <rect x="48" y="112" width="218" height="828" rx="24" fill="url(#side)"/>
+  <rect x="242" y="112" width="24" height="828" fill="url(#side)"/>
+  <circle cx="86" cy="162" r="20" fill="url(#brand)"/>
+  <text x="80" y="170" fill="white" font-size="22" font-weight="700">餐</text>
+  <text x="116" y="160" fill="white" font-size="18" font-weight="700">点餐系统</text>
+  <text x="116" y="181" fill="#8eb8c7" font-size="11">Smart Meal</text>
+
+  <g font-family="Microsoft YaHei, sans-serif" font-size="14">
+    <rect x="66" y="230" width="182" height="48" rx="12" fill="#1e6674"/>
+    <text x="88" y="260" fill="white">▦　工作台</text>
+    <text x="88" y="322" fill="#b8d3dc">◫　菜单管理</text>
+    <text x="88" y="374" fill="#b8d3dc">◉　供应商</text>
+    <text x="88" y="426" fill="#b8d3dc">♙　用户管理</text>
+    <text x="88" y="478" fill="#b8d3dc">▤　点餐汇总</text>
+    <text x="88" y="530" fill="#b8d3dc">◷　操作日志</text>
+  </g>
+  <line x1="76" y1="574" x2="238" y2="574" stroke="#2d5a69"/>
+  <text x="88" y="620" fill="#8eb8c7" font-size="12">系统</text>
+  <text x="88" y="658" fill="#b8d3dc" font-size="14">⚙　设置</text>
+  <circle cx="90" cy="886" r="18" fill="#d7f4ef"/>
+  <text x="116" y="882" fill="white" font-size="13">管理员</text>
+  <text x="116" y="902" fill="#8eb8c7" font-size="11">技术部</text>
+
+  <!-- topbar -->
+  <rect x="266" y="112" width="942" height="72" rx="0" fill="white"/>
+  <text x="300" y="154" fill="#173247" font-size="14">工作台　/　今日概览</text>
+  <rect x="840" y="130" width="210" height="36" rx="18" fill="#f1f6f9"/>
+  <text x="866" y="153" fill="#8a9aa7" font-size="12">搜索菜单、用户或供应商</text>
+  <circle cx="1084" cy="148" r="18" fill="#f1f6f9"/>
+  <text x="1078" y="153" fill="#536c7d" font-size="14">♢</text>
+  <circle cx="1136" cy="148" r="18" fill="url(#brand)"/>
+  <text x="1130" y="153" fill="white" font-size="12">管</text>
+
+  <!-- content header -->
+  <text x="302" y="235" fill="#173247" font-size="27" font-weight="700">早上好，管理员</text>
+  <text x="302" y="265" fill="#788d9b" font-size="13">今天是 2026年07月20日 · 周一，查看本周供餐与点餐进度</text>
+  <rect x="1024" y="218" width="142" height="42" rx="10" fill="url(#brand)"/>
+  <text x="1058" y="244" fill="white" font-size="13">＋ 新建菜单</text>
+
+  <!-- metric cards -->
+  <g filter="url(#shadow)">
+    <rect x="302" y="300" width="202" height="112" rx="16" fill="white"/>
+    <rect x="522" y="300" width="202" height="112" rx="16" fill="white"/>
+    <rect x="742" y="300" width="202" height="112" rx="16" fill="white"/>
+    <rect x="962" y="300" width="204" height="112" rx="16" fill="white"/>
+  </g>
+  <circle cx="338" cy="338" r="18" fill="#e3f8f4"/><text x="331" y="344" fill="#0f9d8d" font-size="18">▦</text>
+  <text x="368" y="330" fill="#7e929f" font-size="12">本周菜单</text><text x="368" y="365" fill="#173247" font-size="26" font-weight="700">18</text><text x="368" y="390" fill="#18a08e" font-size="11">12 个已发布</text>
+  <circle cx="558" cy="338" r="18" fill="#e8f2ff"/><text x="551" y="344" fill="#2f80ed" font-size="18">◉</text>
+  <text x="588" y="330" fill="#7e929f" font-size="12">今日点餐</text><text x="588" y="365" fill="#173247" font-size="26" font-weight="700">186</text><text x="588" y="390" fill="#2f80ed" font-size="11">完成率 92%</text>
+  <circle cx="778" cy="338" r="18" fill="#fff5dd"/><text x="771" y="344" fill="#d99a22" font-size="18">◷</text>
+  <text x="808" y="330" fill="#7e929f" font-size="12">待处理</text><text x="808" y="365" fill="#173247" font-size="26" font-weight="700">4</text><text x="808" y="390" fill="#d99a22" font-size="11">2 个菜单草稿</text>
+  <circle cx="998" cy="338" r="18" fill="#f4ecff"/><text x="991" y="344" fill="#8b5bd2" font-size="18">♙</text>
+  <text x="1028" y="330" fill="#7e929f" font-size="12">启用员工</text><text x="1028" y="365" fill="#173247" font-size="26" font-weight="700">191</text><text x="1028" y="390" fill="#8b5bd2" font-size="11">全部部门</text>
+
+  <!-- main panels -->
+  <rect x="302" y="442" width="566" height="442" rx="18" fill="white" filter="url(#shadow)"/>
+  <text x="328" y="482" fill="#173247" font-size="18" font-weight="700">本周菜单进度</text>
+  <text x="328" y="507" fill="#8295a2" font-size="12">按日期查看早餐、午餐、晚餐发布状态</text>
+  <rect x="738" y="462" width="104" height="32" rx="16" fill="#edf8f6"/><text x="763" y="482" fill="#168f82" font-size="12">查看全部</text>
+
+  <g font-family="Microsoft YaHei, sans-serif">
+    <rect x="328" y="536" width="514" height="76" rx="13" fill="#f5fbfa"/>
+    <text x="348" y="562" fill="#173247" font-size="15" font-weight="700">周一 · 07月20日</text><text x="348" y="587" fill="#7e929f" font-size="11">2 个餐次已发布 · 1 个草稿</text>
+    <rect x="620" y="552" width="58" height="26" rx="13" fill="#dcf5ee"/><text x="635" y="570" fill="#118c7d" font-size="11">早餐</text>
+    <rect x="688" y="552" width="58" height="26" rx="13" fill="#dcf5ee"/><text x="703" y="570" fill="#118c7d" font-size="11">午餐</text>
+    <rect x="756" y="552" width="58" height="26" rx="13" fill="#fff0cf"/><text x="771" y="570" fill="#c78a18" font-size="11">晚餐</text>
+
+    <rect x="328" y="624" width="514" height="76" rx="13" fill="#f8fafc"/>
+    <text x="348" y="650" fill="#173247" font-size="15" font-weight="700">周二 · 07月21日</text><text x="348" y="675" fill="#7e929f" font-size="11">1 个已发布 · 2 个未配置</text>
+    <rect x="620" y="640" width="58" height="26" rx="13" fill="#dcf5ee"/><text x="635" y="658" fill="#118c7d" font-size="11">早餐</text>
+    <rect x="688" y="640" width="58" height="26" rx="13" fill="#eef1f5"/><text x="703" y="658" fill="#7d8b96" font-size="11">午餐</text>
+    <rect x="756" y="640" width="58" height="26" rx="13" fill="#eef1f5"/><text x="771" y="658" fill="#7d8b96" font-size="11">晚餐</text>
+
+    <rect x="328" y="712" width="514" height="76" rx="13" fill="#f8fafc"/>
+    <text x="348" y="738" fill="#173247" font-size="15" font-weight="700">周三 · 07月22日</text><text x="348" y="763" fill="#7e929f" font-size="11">等待供应商提供菜单</text>
+    <rect x="620" y="728" width="194" height="28" rx="14" fill="#eef1f5"/><text x="661" y="747" fill="#7d8b96" font-size="11">暂未配置任何餐次</text>
+
+    <rect x="328" y="806" width="514" height="54" rx="13" fill="url(#soft)"/>
+    <text x="348" y="838" fill="#177f78" font-size="13">默认截止时间：用餐前一天 16:00</text>
+  </g>
+
+  <rect x="888" y="442" width="278" height="210" rx="18" fill="white" filter="url(#shadow)"/>
+  <text x="914" y="482" fill="#173247" font-size="18" font-weight="700">快捷操作</text>
+  <rect x="914" y="508" width="226" height="38" rx="10" fill="#eef9f7"/><text x="935" y="532" fill="#177f78" font-size="13">复制上一周菜单</text>
+  <rect x="914" y="556" width="226" height="38" rx="10" fill="#f2f7fd"/><text x="935" y="580" fill="#316fae" font-size="13">供应商管理</text>
+  <rect x="914" y="604" width="226" height="28" rx="10" fill="#f8fafc"/><text x="935" y="623" fill="#677d8c" font-size="12">员工视角预览</text>
+
+  <rect x="888" y="672" width="278" height="212" rx="18" fill="white" filter="url(#shadow)"/>
+  <text x="914" y="712" fill="#173247" font-size="18" font-weight="700">今日动态</text>
+  <circle cx="925" cy="748" r="5" fill="#16a394"/><text x="944" y="753" fill="#536b79" font-size="12">管理员发布周一午餐</text>
+  <circle cx="925" cy="786" r="5" fill="#d99a22"/><text x="944" y="791" fill="#536b79" font-size="12">周二晚餐仍为草稿</text>
+  <circle cx="925" cy="824" r="5" fill="#2f80ed"/><text x="944" y="829" fill="#536b79" font-size="12">新增供应商“大米先生”</text>
+  <text x="914" y="860" fill="#2f80ed" font-size="12">查看全部操作记录 →</text>
+
+  <!-- mobile preview -->
+  <rect x="1260" y="112" width="292" height="828" rx="38" fill="#102b3f" filter="url(#shadow)"/>
+  <rect x="1270" y="126" width="272" height="800" rx="31" fill="#f6fafc"/>
+  <rect x="1355" y="138" width="102" height="20" rx="10" fill="#102b3f"/>
+  <text x="1294" y="204" fill="#173247" font-size="22" font-weight="700">今天吃什么？</text>
+  <text x="1294" y="230" fill="#8295a2" font-size="12">周一 · 07月20日</text>
+  <rect x="1294" y="258" width="224" height="48" rx="14" fill="url(#brand)"/>
+  <text x="1315" y="279" fill="#dffcf8" font-size="10">点餐截止时间</text><text x="1315" y="297" fill="white" font-size="14" font-weight="700">今天 16:00 前</text>
+
+  <text x="1294" y="346" fill="#173247" font-size="16" font-weight="700">午餐供应商</text>
+  <rect x="1294" y="366" width="224" height="106" rx="16" fill="white" stroke="#dce7ed"/>
+  <circle cx="1324" cy="400" r="17" fill="#e2f7f3"/><text x="1318" y="406" fill="#159184" font-size="13">米</text>
+  <text x="1350" y="397" fill="#173247" font-size="14" font-weight="700">大米先生</text><text x="1350" y="419" fill="#8295a2" font-size="10">任选 2 个菜</text>
+  <rect x="1314" y="438" width="76" height="22" rx="11" fill="#e5f7f3"/><text x="1330" y="453" fill="#148d80" font-size="10">已选择</text>
+
+  <text x="1294" y="512" fill="#173247" font-size="16" font-weight="700">选择菜品</text>
+  <rect x="1294" y="532" width="106" height="82" rx="14" fill="white" stroke="#18a08e" stroke-width="2"/>
+  <text x="1310" y="560" fill="#173247" font-size="13" font-weight="700">红烧肉</text><text x="1310" y="584" fill="#8295a2" font-size="10">荤菜</text><circle cx="1380" cy="548" r="9" fill="#18a08e"/><text x="1376" y="552" fill="white" font-size="9">✓</text>
+  <rect x="1412" y="532" width="106" height="82" rx="14" fill="white" stroke="#dce7ed"/>
+  <text x="1428" y="560" fill="#173247" font-size="13" font-weight="700">青椒肉丝</text><text x="1428" y="584" fill="#8295a2" font-size="10">荤菜</text>
+  <rect x="1294" y="626" width="106" height="82" rx="14" fill="white" stroke="#18a08e" stroke-width="2"/>
+  <text x="1310" y="654" fill="#173247" font-size="13" font-weight="700">时令青菜</text><text x="1310" y="678" fill="#8295a2" font-size="10">素菜</text><circle cx="1380" cy="642" r="9" fill="#18a08e"/><text x="1376" y="646" fill="white" font-size="9">✓</text>
+  <rect x="1412" y="626" width="106" height="82" rx="14" fill="white" stroke="#dce7ed"/>
+  <text x="1428" y="654" fill="#173247" font-size="13" font-weight="700">西红柿蛋</text><text x="1428" y="678" fill="#8295a2" font-size="10">素菜</text>
+
+  <rect x="1294" y="738" width="224" height="44" rx="14" fill="url(#brand)"/>
+  <text x="1370" y="765" fill="white" font-size="14" font-weight="700">确认点餐</text>
+  <rect x="1270" y="842" width="272" height="84" rx="0 0 31 31" fill="white"/>
+  <line x1="1270" y1="842" x2="1542" y2="842" stroke="#e3ebef"/>
+  <text x="1302" y="875" fill="#18a08e" font-size="17">⌂</text><text x="1296" y="898" fill="#18a08e" font-size="10">点餐</text>
+  <text x="1377" y="875" fill="#81929e" font-size="17">▤</text><text x="1366" y="898" fill="#81929e" font-size="10">我的记录</text>
+  <text x="1460" y="875" fill="#81929e" font-size="17">♙</text><text x="1455" y="898" fill="#81929e" font-size="10">我的</text>
+</svg>
