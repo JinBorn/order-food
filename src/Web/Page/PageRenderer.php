@@ -100,6 +100,9 @@ final readonly class PageRenderer
 
         return $response
             ->withHeader(Header::CONTENT_TYPE, 'text/html; charset=utf-8')
+            // 页面里内嵌了与会话绑定的 CSRF token，禁止缓存：
+            // 命中缓存的旧页面会带着已失效的 token 提交，导致 422「页面已过期」。
+            ->withHeader(Header::CACHE_CONTROL, 'no-store')
             ->withBody(Body::create($html));
     }
 }

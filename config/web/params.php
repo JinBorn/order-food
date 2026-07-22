@@ -28,6 +28,9 @@ return [
                 'save_path' => $sessionSavePath,
                 'gc_probability' => 1,
                 'gc_divisor' => 100,
+                // 拒绝未知会话 ID：浏览器带着已失效的旧 SID 访问时立即轮换并下发新
+                // cookie，避免旧 cookie 长期漂移引发 CSRF 不匹配等问题（也更安全）。
+                'use_strict_mode' => 1,
             ],
             'handler' => null,
         ],

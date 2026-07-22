@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use App\Web\NotFound\NotFoundHandler;
+use App\Web\Shared\CsrfFailureHandler;
 use App\Web\Shared\Middleware\AppSessionMiddleware;
 use Yiisoft\Csrf\CsrfTokenMiddleware;
 use Yiisoft\Definitions\DynamicReference;
@@ -43,6 +44,13 @@ return [
         '__construct()' => [
             Reference::to(HydratorAttributeParametersResolver::class),
             Reference::to(RequestInputParametersResolver::class),
+        ],
+    ],
+
+    // CSRF 失败返回统一 JSON（默认是纯文本 422，前端无法解析提示）。
+    CsrfTokenMiddleware::class => [
+        '__construct()' => [
+            'failureHandler' => Reference::to(CsrfFailureHandler::class),
         ],
     ],
 ];
