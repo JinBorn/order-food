@@ -40,7 +40,6 @@ final class OrderSelectionValidator
             $this->nullableInt($ruleData['choose_count'] ?? null),
             $this->nullableInt($ruleData['meat_count'] ?? null),
             $this->nullableInt($ruleData['veg_count'] ?? null),
-            (int) ($ruleData['main_count'] ?? 1),
         );
 
         $rawItems = $publicationSnapshot['items'] ?? null;
@@ -112,7 +111,8 @@ final class OrderSelectionValidator
                 MenuRule::CATEGORY_VEGETABLE => $rule->vegetableCount ?? 0,
             ],
             MenuRule::MAIN_MEAT_VEGETABLE => [
-                MenuRule::CATEGORY_MAIN => $rule->mainCount,
+                // 主菜 N 选 1：不论菜单录了几个主菜，员工固定选 1 个。
+                MenuRule::CATEGORY_MAIN => 1,
                 MenuRule::CATEGORY_MEAT => $rule->meatCount ?? 0,
                 MenuRule::CATEGORY_VEGETABLE => $rule->vegetableCount ?? 0,
             ],

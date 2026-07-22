@@ -118,12 +118,12 @@
         if (rule.type === 1) return { valid: count(1) === 1 && selected.length === 1, text: `普通菜 ${count(1)}/1` };
         if (rule.type === 2) return { valid: count(1) === rule.choose_count && selected.length === rule.choose_count, text: `普通菜 ${count(1)}/${rule.choose_count}` };
         const parts = [];
-        const mainCount = Number(rule.main_count || 1);
-        if (rule.type === 4) parts.push(`主菜 ${count(2)}/${mainCount}`);
+        // 规则 4 为"主菜 N 选 1"：不论菜单里有几个主菜，固定选 1 个。
+        if (rule.type === 4) parts.push(`主菜 ${count(2)}/1`);
         parts.push(`荤菜 ${count(3)}/${rule.meat_count}`, `素菜 ${count(4)}/${rule.veg_count}`);
-        const required = Number(rule.meat_count) + Number(rule.veg_count) + (rule.type === 4 ? mainCount : 0);
+        const required = Number(rule.meat_count) + Number(rule.veg_count) + (rule.type === 4 ? 1 : 0);
         return {
-          valid: count(3) === rule.meat_count && count(4) === rule.veg_count && (rule.type !== 4 || count(2) === mainCount) && selected.length === required,
+          valid: count(3) === rule.meat_count && count(4) === rule.veg_count && (rule.type !== 4 || count(2) === 1) && selected.length === required,
           text: parts.join(' · '),
         };
       }

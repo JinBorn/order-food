@@ -39,10 +39,9 @@ final class MenuRule
         public ?int $chooseCount = null,
         public ?int $meatCount = null,
         public ?int $vegetableCount = null,
-        public int $mainCount = 1,
     ) {}
 
-    public static function create(int $type, ?int $chooseCount, ?int $meatCount, ?int $vegetableCount, int $mainCount = 1): self
+    public static function create(int $type, ?int $chooseCount, ?int $meatCount, ?int $vegetableCount): self
     {
         if (!isset(self::TYPES[$type])) {
             throw new ValidationException('选餐规则不合法');
@@ -52,15 +51,12 @@ final class MenuRule
             throw new ValidationException('任选数量必须是正整数');
         }
 
-        if ($type === self::MAIN_MEAT_VEGETABLE && $mainCount < 1) {
-            throw new ValidationException('主菜数量必须是正整数');
-        }
         if (in_array($type, [self::MEAT_VEGETABLE, self::MAIN_MEAT_VEGETABLE], true)
             && ($meatCount === null || $meatCount < 1 || $vegetableCount === null || $vegetableCount < 1)) {
             throw new ValidationException('荤菜和素菜数量必须是正整数');
         }
 
-        return new self($type, $chooseCount, $meatCount, $vegetableCount, $mainCount);
+        return new self($type, $chooseCount, $meatCount, $vegetableCount);
     }
 
     /** @return list<int> */
@@ -79,7 +75,8 @@ final class MenuRule
             self::SINGLE => '单选 1 个普通菜',
             self::CHOOSE => sprintf('任选 %d 个普通菜', $this->chooseCount ?? 0),
             self::MEAT_VEGETABLE => sprintf('任选 %d 荤 + %d 素', $this->meatCount ?? 0, $this->vegetableCount ?? 0),
-            self::MAIN_MEAT_VEGETABLE => sprintf('主菜 %d 选 1 + %d 荤 + %d 素', $this->mainCount, $this->meatCount ?? 0, $this->vegetableCount ?? 0),
+            // 主菜按"N 选 1"：菜单可录任意多个主菜供挑选，员工固定选 1 个。
+            self::MAIN_MEAT_VEGETABLE => sprintf('主菜选 1 + %d 荤 + %d 素', $this->meatCount ?? 0, $this->vegetableCount ?? 0),
         };
     }
 
@@ -100,7 +97,8 @@ final class MenuRule
             $this->type === self::CHOOSE && $category === self::CATEGORY_PLAIN => $this->chooseCount ?? 0,
             $this->type === self::MEAT_VEGETABLE && $category === self::CATEGORY_MEAT => $this->meatCount ?? 0,
             $this->type === self::MEAT_VEGETABLE && $category === self::CATEGORY_VEGETABLE => $this->vegetableCount ?? 0,
-            $this->type === self::MAIN_MEAT_VEGETABLE && $category === self::CATEGORY_MAIN => $this->mainCount,
+            // 主菜 N 选 1：发布时至少 1 个主菜即可，数量不限。
+            $this->type === self::MAIN_MEAT_VEGETABLE && $category === self::CATEGORY_MAIN => 1,
             $this->type === self::MAIN_MEAT_VEGETABLE && $category === self::CATEGORY_MEAT => $this->meatCount ?? 0,
             $this->type === self::MAIN_MEAT_VEGETABLE && $category === self::CATEGORY_VEGETABLE => $this->vegetableCount ?? 0,
             default => 0,
@@ -115,7 +113,6 @@ final class MenuRule
             self::nullableInt($row['choose_count'] ?? null),
             self::nullableInt($row['meat_count'] ?? null),
             self::nullableInt($row['veg_count'] ?? null),
-            (int) ($row['main_count'] ?? 1),
         );
     }
 

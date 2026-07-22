@@ -90,7 +90,6 @@ final readonly class MenuService
             $this->nullableInt($input['choose_count'] ?? null),
             $this->nullableInt($input['meat_count'] ?? null),
             $this->nullableInt($input['veg_count'] ?? null),
-            (int) ($input['main_count'] ?? 1),
         );
         $items = $this->normalizeItems($input['items'] ?? [], $rule);
         $slotId = $this->menus->ensureSlot($date, $mealType, $userId);
@@ -185,7 +184,6 @@ final readonly class MenuService
                     'choose_count' => $rule->chooseCount,
                     'meat_count' => $rule->meatCount,
                     'veg_count' => $rule->vegetableCount,
-                    'main_count' => $rule->mainCount,
                 ],
                 'deadline_at' => $deadline->format(DATE_ATOM),
                 'items' => array_map(static fn(array $item): array => [
@@ -440,7 +438,6 @@ final readonly class MenuService
             'choose_count' => $rule->chooseCount,
             'meat_count' => $rule->meatCount,
             'veg_count' => $rule->vegetableCount,
-            'main_count' => $rule->mainCount,
             'deadline_override_at' => $row['deadline_override_at'],
             'draft_revision' => (int) $row['draft_revision'],
             'published_version_no' => $row['published_version_no'] === null ? null : (int) $row['published_version_no'],

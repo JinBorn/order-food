@@ -22,7 +22,7 @@ final class MenuRuleTest extends TestCase
         MenuRule::create(MenuRule::MEAT_VEGETABLE, null, 2, 0);
     }
 
-    public function testCombinationValidatesCandidateCounts(): void
+    public function testMainCombinationAllowsMultipleMainCandidates(): void
     {
         $rule = MenuRule::create(MenuRule::MAIN_MEAT_VEGETABLE, null, 2, 1);
         $rule->validateCounts([
@@ -31,7 +31,19 @@ final class MenuRuleTest extends TestCase
             MenuRule::CATEGORY_VEGETABLE => 1,
         ]);
 
-        self::assertSame('主菜 1 选 1 + 2 荤 + 1 素', $rule->description());
+        self::assertSame('主菜选 1 + 2 荤 + 1 素', $rule->description());
+    }
+
+    public function testMainCombinationRequiresAtLeastOneMainCandidate(): void
+    {
+        $rule = MenuRule::create(MenuRule::MAIN_MEAT_VEGETABLE, null, 1, 1);
+
+        $this->expectException(ValidationException::class);
+        $rule->validateCounts([
+            MenuRule::CATEGORY_MAIN => 0,
+            MenuRule::CATEGORY_MEAT => 1,
+            MenuRule::CATEGORY_VEGETABLE => 1,
+        ]);
     }
 
     public function testInsufficientCandidatesCannotPublish(): void

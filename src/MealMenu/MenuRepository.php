@@ -157,7 +157,6 @@ final readonly class MenuRepository
             'choose_count' => $rule->chooseCount,
             'meat_count' => $rule->meatCount,
             'veg_count' => $rule->vegetableCount,
-            'main_count' => $rule->mainCount,
             'deadline_override_at' => $deadlineOverride ?: null,
             'updated_by' => $userId,
             'updated_at' => date('Y-m-d H:i:s'),

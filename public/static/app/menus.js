@@ -59,7 +59,6 @@
         choose_count: 1,
         meat_count: 1,
         veg_count: 1,
-        main_count: 1,
         deadline_override: '',
         draft_revision: null,
         plain: '',
@@ -165,7 +164,6 @@
           choose_count: menu?.choose_count || 1,
           meat_count: menu?.meat_count || 1,
           veg_count: menu?.veg_count || 1,
-          main_count: menu?.main_count || 1,
           deadline_override: menu?.deadline_override_at || '',
           draft_revision: menu?.draft_revision || null,
           plain: itemText(1),
@@ -204,7 +202,6 @@
             choose_count: form.choose_count,
             meat_count: form.meat_count,
             veg_count: form.veg_count,
-            main_count: form.main_count,
             deadline_override: form.deadline_override,
             draft_revision: form.draft_revision,
             items: buildItems(),
@@ -526,9 +523,6 @@
           <el-form-item v-if="form.rule_type === 2" label="任选数量">
             <el-input-number v-model="form.choose_count" :min="1" controls-position="right" />
           </el-form-item>
-          <el-form-item v-if="form.rule_type === 4" label="主菜数量">
-            <el-input-number v-model="form.main_count" :min="1" controls-position="right" />
-          </el-form-item>
           <el-form-item v-if="form.rule_type >= 3" label="组合数量">
             <div class="combo-counts">
               <label><span>荤菜数量</span><el-input-number v-model="form.meat_count" :min="1" controls-position="right" /></label>
@@ -542,7 +536,7 @@
             <el-input v-model="form.plain" type="textarea" :rows="7" placeholder="每行一个菜名，可直接粘贴" />
           </el-form-item>
           <el-form-item v-if="form.rule_type === 4" label="主菜">
-            <el-input v-model="form.main" type="textarea" :rows="3" placeholder="每行一个主菜" />
+            <el-input v-model="form.main" type="textarea" :rows="3" placeholder="每行一个主菜，员工从中任选 1 个" />
           </el-form-item>
           <el-form-item v-if="form.rule_type >= 3" label="荤菜">
             <el-input v-model="form.meat" type="textarea" :rows="5" placeholder="每行一个荤菜" />

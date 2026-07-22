@@ -77,6 +77,14 @@ final class OrderSelectionValidatorTest extends TestCase
         (new OrderSelectionValidator())->validate($this->combinationSnapshot(), [3, 4, 5, 6]);
     }
 
+    public function testRejectsMultipleMainDishesForMainCombination(): void
+    {
+        $this->expectException(ValidationException::class);
+        $this->expectExceptionMessage('所选菜品数量不符合规则');
+
+        (new OrderSelectionValidator())->validate($this->combinationSnapshot(), [3, 7, 4, 6]);
+    }
+
     /** @return array<string, mixed> */
     private function combinationSnapshot(): array
     {
@@ -98,6 +106,7 @@ final class OrderSelectionValidatorTest extends TestCase
                 ['item_id' => 1, 'name' => '普通一', 'category' => MenuRule::CATEGORY_PLAIN],
                 ['item_id' => 2, 'name' => '普通二', 'category' => MenuRule::CATEGORY_PLAIN],
                 ['item_id' => 3, 'name' => '主菜', 'category' => MenuRule::CATEGORY_MAIN],
+                ['item_id' => 7, 'name' => '主菜二', 'category' => MenuRule::CATEGORY_MAIN],
                 ['item_id' => 4, 'name' => '荤菜一', 'category' => MenuRule::CATEGORY_MEAT],
                 ['item_id' => 5, 'name' => '荤菜二', 'category' => MenuRule::CATEGORY_MEAT],
                 ['item_id' => 6, 'name' => '素菜', 'category' => MenuRule::CATEGORY_VEGETABLE],

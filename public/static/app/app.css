@@ -2346,6 +2346,11 @@ button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .order-filter-card .el-segmented {
+    width: 100%;
+    grid-column: 1 / -1;
+  }
+
   .order-filter-card .el-input,
   .order-filter-card .el-select,
   .order-filter-card .el-date-editor {
@@ -2353,7 +2358,7 @@ button {
   }
 
   .order-filter-card .el-date-editor,
-  .order-filter-card .el-input:first-child {
+  .order-filter-card .order-keyword-filter {
     grid-column: 1 / -1;
   }
 }
@@ -2400,8 +2405,12 @@ button {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .order-filter-card .el-segmented {
+    width: 100%;
+  }
+
   .order-filter-card .el-date-editor,
-  .order-filter-card .el-input:first-child {
+  .order-filter-card .order-keyword-filter {
     grid-column: auto;
   }
 }
