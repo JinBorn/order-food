@@ -83,15 +83,15 @@
       <main class="app-main orders-workspace">
         <div class="page-heading orders-heading"><div><h1 class="page-title">大家的点餐记录</h1><p>查看大家的点餐情况，便于协调用餐</p></div><el-button type="primary" @click="goOrdering"><el-icon><Dish /></el-icon>去点餐</el-button></div>
 
-        <section class="page-card filter-card order-filter-card">
+        <section class="page-card filter-card">
           <div class="toolbar-filters">
-            <el-input v-model="filter.keyword" clearable placeholder="搜索姓名或用户名" @keyup.enter="load(true)" />
-            <el-select v-model="filter.branch" clearable placeholder="全部分部"><el-option v-for="item in branchOptions" :key="item.value" :label="item.label" :value="item.value" /></el-select>
-            <el-date-picker v-model="dateRange" type="daterange" value-format="YYYY-MM-DD" start-placeholder="开始日期" end-placeholder="结束日期" />
-            <el-select v-model="filter.mealType" clearable placeholder="全部餐次"><el-option v-for="(name, value) in MEALS" :key="value" :label="name" :value="Number(value)" /></el-select>
-            <el-select v-model="filter.supplierId" clearable filterable placeholder="全部供应商"><el-option v-for="item in supplierOptions" :key="item.id" :label="item.name" :value="item.id" /></el-select>
-            <el-select v-model="filter.status" clearable placeholder="全部状态"><el-option v-for="(name, value) in STATUSES" :key="value" :label="name" :value="Number(value)" /></el-select>
-            <el-button type="primary" @click="load(true)">筛选</el-button><el-button @click="reset">重置</el-button>
+            <el-input v-model="filter.keyword" placeholder="搜索姓名或用户名" clearable style="width: 200px" @keyup.enter="load(true)" @clear="load(true)" />
+            <el-select v-model="filter.branch" placeholder="全部部门" clearable style="width: 140px" @change="load(true)"><el-option v-for="item in branchOptions" :key="item.value" :label="item.label" :value="item.value" /></el-select>
+            <el-date-picker v-model="dateRange" type="daterange" value-format="YYYY-MM-DD" start-placeholder="开始日期" end-placeholder="结束日期" style="width: 240px" />
+            <el-select v-model="filter.mealType" placeholder="全部餐次" clearable style="width: 110px" @change="load(true)"><el-option v-for="(name, value) in MEALS" :key="value" :label="name" :value="Number(value)" /></el-select>
+            <el-select v-model="filter.supplierId" placeholder="全部供应商" clearable filterable style="width: 150px" @change="load(true)"><el-option v-for="item in supplierOptions" :key="item.id" :label="item.name" :value="item.id" /></el-select>
+            <el-select v-model="filter.status" placeholder="全部状态" clearable style="width: 130px" @change="load(true)"><el-option v-for="(name, value) in STATUSES" :key="value" :label="name" :value="Number(value)" /></el-select>
+            <el-button type="primary" @click="load(true)">查询</el-button><el-button @click="reset">重置</el-button>
           </div>
         </section>
 

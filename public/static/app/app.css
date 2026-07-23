@@ -1700,25 +1700,6 @@ button {
   margin-bottom: 0;
 }
 
-.order-filter-card .toolbar-filters {
-  display: grid;
-  grid-template-columns: minmax(170px, 1fr) minmax(112px, 0.7fr) minmax(230px, 1.35fr) minmax(105px, 0.65fr) minmax(132px, 0.8fr) minmax(105px, 0.65fr) auto auto;
-  gap: 10px;
-  align-items: center;
-}
-
-.order-filter-card .el-input,
-.order-filter-card .el-select,
-.order-filter-card .el-date-editor {
-  width: 100% !important;
-  min-width: 0;
-}
-
-.order-filter-card .el-button {
-  width: 72px;
-  margin: 0;
-}
-
 .order-table-card {
   overflow: hidden;
 }
@@ -1874,18 +1855,6 @@ button {
 
   .welcome-copy {
     display: none;
-  }
-
-  .order-filter-card .toolbar-filters {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .order-filter-card .el-date-editor {
-    grid-column: span 2;
-  }
-
-  .order-filter-card .el-button {
-    width: 100%;
   }
 }
 
@@ -2407,21 +2376,6 @@ button {
   .orders-heading {
     align-items: flex-start;
   }
-
-  .order-filter-card .toolbar-filters {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .order-filter-card .el-input,
-  .order-filter-card .el-select,
-  .order-filter-card .el-date-editor {
-    width: 100% !important;
-  }
-
-  .order-filter-card .el-input,
-  .order-filter-card .el-date-editor {
-    grid-column: 1 / -1;
-  }
 }
 
 @media (max-width: 389px) {
@@ -2460,10 +2414,6 @@ button {
 
   .ordering-week-tabs button span {
     display: none;
-  }
-
-  .order-filter-card .toolbar-filters {
-    grid-template-columns: minmax(0, 1fr);
   }
 }
 
