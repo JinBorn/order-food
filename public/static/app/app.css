@@ -1700,15 +1700,12 @@ button {
   margin-bottom: 0;
 }
 
-.order-table-card {
-  overflow: hidden;
-}
-
-.order-table-card .desktop-table {
+/* 点餐记录表格：列数多需要最小宽度防挤压 */
+.orders-workspace .desktop-table {
   min-width: 920px;
 }
 
-.order-table-card .el-table__cell {
+.orders-workspace .el-table__cell {
   vertical-align: middle;
 }
 
