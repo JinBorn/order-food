@@ -1691,6 +1691,51 @@ button {
   display: none;
 }
 
+.orders-workspace {
+  display: grid;
+  gap: 16px;
+}
+
+.orders-heading {
+  margin-bottom: 0;
+}
+
+.order-filter-card .toolbar-filters {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.8fr) minmax(190px, 1.25fr) minmax(112px, 0.7fr) minmax(230px, 1.35fr) minmax(105px, 0.65fr) minmax(132px, 0.8fr) minmax(105px, 0.65fr) auto auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.order-filter-card .el-radio-group,
+.order-filter-card .el-input,
+.order-filter-card .el-select,
+.order-filter-card .el-date-editor {
+  width: 100% !important;
+  min-width: 0;
+}
+
+.order-filter-card .el-button {
+  width: 72px;
+  margin: 0;
+}
+
+.order-table-card {
+  overflow: hidden;
+}
+
+.order-table-card .desktop-table {
+  min-width: 920px;
+}
+
+.order-table-card .el-table__cell {
+  vertical-align: middle;
+}
+
+.order-mobile-cards {
+  display: none;
+}
+
 .order-record-card {
   padding: 15px 15px 13px;
   background: #fff;
@@ -1740,7 +1785,9 @@ button {
 
 .order-record-card p {
   margin: 0 0 8px;
+  color: var(--text);
   line-height: 1.65;
+  overflow-wrap: anywhere;
 }
 
 .history-order-summary {
@@ -1794,9 +1841,17 @@ button {
   border-radius: 14px;
 }
 
+.revision-card header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
 .revision-card p {
   margin: 10px 0 7px;
   line-height: 1.6;
+  overflow-wrap: anywhere;
 }
 
 .revision-card small {
@@ -1820,6 +1875,20 @@ button {
 
   .welcome-copy {
     display: none;
+  }
+
+  .order-filter-card .toolbar-filters {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .order-filter-card .el-radio-group,
+  .order-filter-card .order-keyword-filter,
+  .order-filter-card .el-date-editor {
+    grid-column: span 2;
+  }
+
+  .order-filter-card .el-button {
+    width: 100%;
   }
 }
 
@@ -2346,7 +2415,7 @@ button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .order-filter-card .el-segmented {
+  .order-filter-card .el-radio-group {
     width: 100%;
     grid-column: 1 / -1;
   }
@@ -2405,7 +2474,7 @@ button {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .order-filter-card .el-segmented {
+  .order-filter-card .el-radio-group {
     width: 100%;
   }
 

@@ -21,10 +21,6 @@
       const currentOrder = ref(null);
       const dateRange = ref([]);
       const recordScope = ref('mine');
-      const recordScopeOptions = [
-        { label: '我的记录', value: 'mine' },
-        { label: '全部记录', value: 'all' },
-      ];
       const filter = reactive({ page: 1, pageSize: 50, keyword: '', branch: null, mealType: null, supplierId: null, status: null, userId: App.user.id });
 
       function applyRecordScope() {
@@ -88,7 +84,7 @@
       onMounted(() => load());
       return {
         loading, list, total, supplierOptions, revisions, revisionLoading, drawerVisible, currentOrder, dateRange, filter,
-        recordScope, recordScopeOptions, MEALS, STATUSES, STATUS_TYPES, load, reset, changeRecordScope, openRevisions, itemNames, statusType, selectedFromRevision, goOrdering,
+        recordScope, MEALS, STATUSES, STATUS_TYPES, load, reset, changeRecordScope, openRevisions, itemNames, statusType, selectedFromRevision, goOrdering,
         branchOptions: App.branchOptions(), branchName: App.branchName,
       };
     },
@@ -99,7 +95,10 @@
 
         <section class="page-card filter-card order-filter-card">
           <div class="toolbar-filters">
-            <el-segmented v-model="recordScope" :options="recordScopeOptions" @change="changeRecordScope" />
+            <el-radio-group v-model="recordScope" size="small" @change="changeRecordScope">
+              <el-radio-button value="mine">我的记录</el-radio-button>
+              <el-radio-button value="all">全部记录</el-radio-button>
+            </el-radio-group>
             <el-input class="order-keyword-filter" v-model="filter.keyword" clearable placeholder="搜索餐次或用户名" @keyup.enter="load(true)" />
             <el-select v-model="filter.branch" clearable placeholder="全部分部"><el-option v-for="item in branchOptions" :key="item.value" :label="item.label" :value="item.value" /></el-select>
             <el-date-picker v-model="dateRange" type="daterange" value-format="YYYY-MM-DD" start-placeholder="开始日期" end-placeholder="结束日期" />
