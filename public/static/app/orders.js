@@ -20,12 +20,9 @@
       const drawerVisible = ref(false);
       const currentOrder = ref(null);
       const dateRange = ref([]);
-      const recordScope = ref('mine');
-      const filter = reactive({ page: 1, pageSize: 50, keyword: '', branch: null, mealType: null, supplierId: null, status: null, userId: App.user.id });
-
-      function applyRecordScope() {
-        filter.userId = recordScope.value === 'mine' ? App.user.id : null;
-      }
+      // 默认为当前用户姓名关键字，看所有人的记录时重置即可清空
+      const keywordDefault = App.user ? (App.user.real_name || App.user.username) : '';
+      const filter = reactive({ page: 1, pageSize: 50, keyword: keywordDefault, branch: null, mealType: null, supplierId: null, status: null });
 
       function query() {
         const params = new URLSearchParams();
@@ -36,7 +33,6 @@
 
       async function load(reset = false) {
         if (reset) filter.page = 1;
-        applyRecordScope();
         loading.value = true;
         try {
           const data = await App.http.get(`/api/meal-orders?${query()}`);
@@ -51,15 +47,9 @@
       }
 
       function reset() {
-        recordScope.value = 'mine';
-        Object.assign(filter, { page: 1, keyword: '', branch: null, mealType: null, supplierId: null, status: null, userId: App.user.id });
+        Object.assign(filter, { page: 1, keyword: '', branch: null, mealType: null, supplierId: null, status: null });
         dateRange.value = [];
         load();
-      }
-
-      function changeRecordScope(scope) {
-        recordScope.value = scope;
-        load(true);
       }
 
       async function openRevisions(row) {
@@ -84,7 +74,7 @@
       onMounted(() => load());
       return {
         loading, list, total, supplierOptions, revisions, revisionLoading, drawerVisible, currentOrder, dateRange, filter,
-        recordScope, MEALS, STATUSES, STATUS_TYPES, load, reset, changeRecordScope, openRevisions, itemNames, statusType, selectedFromRevision, goOrdering,
+        MEALS, STATUSES, STATUS_TYPES, load, reset, openRevisions, itemNames, statusType, selectedFromRevision, goOrdering,
         branchOptions: App.branchOptions(), branchName: App.branchName,
       };
     },
@@ -95,11 +85,7 @@
 
         <section class="page-card filter-card order-filter-card">
           <div class="toolbar-filters">
-            <el-radio-group v-model="recordScope" size="small" @change="changeRecordScope">
-              <el-radio-button value="mine">我的记录</el-radio-button>
-              <el-radio-button value="all">全部记录</el-radio-button>
-            </el-radio-group>
-            <el-input class="order-keyword-filter" v-model="filter.keyword" clearable placeholder="搜索餐次或用户名" @keyup.enter="load(true)" />
+            <el-input v-model="filter.keyword" clearable placeholder="搜索姓名或用户名" @keyup.enter="load(true)" />
             <el-select v-model="filter.branch" clearable placeholder="全部分部"><el-option v-for="item in branchOptions" :key="item.value" :label="item.label" :value="item.value" /></el-select>
             <el-date-picker v-model="dateRange" type="daterange" value-format="YYYY-MM-DD" start-placeholder="开始日期" end-placeholder="结束日期" />
             <el-select v-model="filter.mealType" clearable placeholder="全部餐次"><el-option v-for="(name, value) in MEALS" :key="value" :label="name" :value="Number(value)" /></el-select>

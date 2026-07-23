@@ -1702,12 +1702,11 @@ button {
 
 .order-filter-card .toolbar-filters {
   display: grid;
-  grid-template-columns: minmax(150px, 0.8fr) minmax(190px, 1.25fr) minmax(112px, 0.7fr) minmax(230px, 1.35fr) minmax(105px, 0.65fr) minmax(132px, 0.8fr) minmax(105px, 0.65fr) auto auto;
+  grid-template-columns: minmax(170px, 1fr) minmax(112px, 0.7fr) minmax(230px, 1.35fr) minmax(105px, 0.65fr) minmax(132px, 0.8fr) minmax(105px, 0.65fr) auto auto;
   gap: 10px;
   align-items: center;
 }
 
-.order-filter-card .el-radio-group,
 .order-filter-card .el-input,
 .order-filter-card .el-select,
 .order-filter-card .el-date-editor {
@@ -1881,8 +1880,6 @@ button {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
-  .order-filter-card .el-radio-group,
-  .order-filter-card .order-keyword-filter,
   .order-filter-card .el-date-editor {
     grid-column: span 2;
   }
@@ -2415,19 +2412,14 @@ button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .order-filter-card .el-radio-group {
-    width: 100%;
-    grid-column: 1 / -1;
-  }
-
   .order-filter-card .el-input,
   .order-filter-card .el-select,
   .order-filter-card .el-date-editor {
     width: 100% !important;
   }
 
-  .order-filter-card .el-date-editor,
-  .order-filter-card .order-keyword-filter {
+  .order-filter-card .el-input,
+  .order-filter-card .el-date-editor {
     grid-column: 1 / -1;
   }
 }
@@ -2472,15 +2464,6 @@ button {
 
   .order-filter-card .toolbar-filters {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .order-filter-card .el-radio-group {
-    width: 100%;
-  }
-
-  .order-filter-card .el-date-editor,
-  .order-filter-card .order-keyword-filter {
-    grid-column: auto;
   }
 }
 
