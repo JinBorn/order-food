@@ -627,6 +627,14 @@ button {
   align-items: center;
 }
 
+/* 筛选控件统一高度：输入/下拉/日期默认 32px，与按钮的 38px 对齐 */
+.toolbar-filters .el-input__wrapper,
+.toolbar-filters .el-select__wrapper,
+.toolbar-filters .el-date-editor.el-input__wrapper,
+.toolbar-filters .el-button {
+  height: 38px;
+}
+
 /* 桌面端筛选控件默认宽度：未写内联宽度时避免撑满整行（Element Plus 默认 width:100%） */
 .toolbar-filters .el-input {
   width: 240px;
@@ -1691,15 +1699,6 @@ button {
   display: none;
 }
 
-.orders-workspace {
-  display: grid;
-  gap: 16px;
-}
-
-.orders-heading {
-  margin-bottom: 0;
-}
-
 /* 点餐记录表格：列数多需要最小宽度防挤压 */
 .orders-workspace .desktop-table {
   min-width: 920px;
@@ -2072,11 +2071,13 @@ button {
   }
 
   .toolbar-filters .el-input,
-  .toolbar-filters .el-select {
+  .toolbar-filters .el-select,
+  .toolbar-filters .el-date-editor--daterange {
     width: 100% !important;
   }
 
-  .toolbar-filters .el-input:first-child {
+  .toolbar-filters .el-input:first-child,
+  .toolbar-filters .el-date-editor--daterange {
     grid-column: 1 / -1;
   }
 
