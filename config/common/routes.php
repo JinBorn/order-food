@@ -37,6 +37,9 @@ return [
     Route::get('/orders')
         ->action(Web\Page\OrdersPageAction::class)
         ->name('page.orders'),
+    Route::get('/summary')
+        ->action(Web\Page\SummaryPageAction::class)
+        ->name('page.summary'),
 
     // API 分组：统一异常处理（转 JSON + 日志）包裹全部接口。
     Group::create('/api')
@@ -184,5 +187,27 @@ return [
                 ->middleware(AuthMiddleware::class)
                 ->action(Web\MealOrder\RevisionsAction::class)
                 ->name('api.meal-orders.revisions'),
+
+            // 点餐汇总与 CSV 导出（需管理员）。
+            Route::get('/meal-summary/dishes')
+                ->middleware(AdminMiddleware::class)
+                ->action(Web\MealSummary\DishesAction::class)
+                ->name('api.meal-summary.dishes'),
+            Route::get('/meal-summary/detail')
+                ->middleware(AdminMiddleware::class)
+                ->action(Web\MealSummary\DetailAction::class)
+                ->name('api.meal-summary.detail'),
+            Route::get('/meal-summary/users')
+                ->middleware(AdminMiddleware::class)
+                ->action(Web\MealSummary\UsersAction::class)
+                ->name('api.meal-summary.users'),
+            Route::get('/meal-summary/missing')
+                ->middleware(AdminMiddleware::class)
+                ->action(Web\MealSummary\MissingAction::class)
+                ->name('api.meal-summary.missing'),
+            Route::get('/meal-summary/export')
+                ->middleware(AdminMiddleware::class)
+                ->action(Web\MealSummary\ExportAction::class)
+                ->name('api.meal-summary.export'),
         ),
 ];

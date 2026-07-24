@@ -26,6 +26,7 @@ window.App = (function () {
     profile: { title: '个人中心', eyebrow: '账号与安全' },
     ordering: { title: '员工点餐', eyebrow: '本周与未来供餐' },
     orders: { title: '点餐记录', eyebrow: '全员点餐查询' },
+    summary: { title: '点餐汇总', eyebrow: '统计与导出' },
   };
 
   function branchOptions() {
@@ -155,6 +156,9 @@ window.App = (function () {
             <button type="button" title="点餐记录" :class="{ active: active === 'orders' }" @click="go(urls.orders)">
               <el-icon><Tickets /></el-icon><span>点餐记录</span>
             </button>
+            <button type="button" title="点餐汇总" :class="{ active: active === 'summary' }" @click="go(urls.summary)">
+              <el-icon><Histogram /></el-icon><span>点餐汇总</span>
+            </button>
             <button type="button" title="用户管理" :class="{ active: active === 'users' }" @click="go(urls.users)">
               <el-icon><UserFilled /></el-icon><span>用户管理</span>
             </button>
@@ -218,7 +222,7 @@ window.App = (function () {
           <button v-if="isAdmin" type="button" :class="{ active: active === 'users' }" @click="go(urls.users)">
             <el-icon><UserFilled /></el-icon><span>用户</span>
           </button>
-          <button v-if="isAdmin" type="button" :class="{ active: active === 'suppliers' }" @click="openMore">
+          <button v-if="isAdmin" type="button" :class="{ active: active === 'suppliers' || active === 'summary' }" @click="openMore">
             <el-icon><MoreFilled /></el-icon><span>更多</span>
           </button>
           <button type="button" :class="{ active: active === 'profile' }" @click="go(urls.profile)">
@@ -228,6 +232,7 @@ window.App = (function () {
 
         <el-drawer v-model="moreVisible" title="更多管理" direction="btt" size="270px" class="mobile-more-drawer">
           <div class="mobile-more-grid">
+            <button type="button" @click="go(urls.summary)"><el-icon><Histogram /></el-icon><span>点餐汇总</span></button>
             <button type="button" @click="go(urls.suppliers)"><el-icon><Shop /></el-icon><span>供应商管理</span></button>
             <button type="button" @click="go(urls.profile)"><el-icon><Setting /></el-icon><span>账号设置</span></button>
             <button type="button" @click="logout"><el-icon><SwitchButton /></el-icon><span>退出登录</span></button>

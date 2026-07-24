@@ -282,14 +282,13 @@ final readonly class MenuRepository
         return $rows;
     }
 
-    /** @return array<string,mixed>|null */
-
     public function delete(int $menuId): void
     {
         $this->db->createCommand()->delete('{{%oa_meal_menu_items}}', ['menu_id' => $menuId])->execute();
         $this->db->createCommand()->delete('{{%oa_meal_menus}}', ['id' => $menuId])->execute();
     }
 
+    /** @return array<string,mixed>|null */
     public function latestPublication(int $menuId): ?array
     {
         $row = $this->db->createCommand(

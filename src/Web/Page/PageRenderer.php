@@ -59,6 +59,7 @@ final readonly class PageRenderer
                     'profile' => $this->urlGenerator->generate('page.profile'),
                     'ordering' => $this->urlGenerator->generate('page.ordering'),
                     'orders' => $this->urlGenerator->generate('page.orders'),
+                    'summary' => $this->urlGenerator->generate('page.summary'),
                 ],
             ],
             JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES,
