@@ -1,0 +1,6 @@
+{"file": ".trellis/spec/backend/directory-structure.md", "reason": "新增 src/MealSummary 与 src/Web/MealSummary 模块,目录与命名必须遵循既有结构"}
+{"file": ".trellis/spec/backend/database-guidelines.md", "reason": "手写参数化 SQL 与 {{%oa_...}} 表前缀约定;库内存在无前缀旧表,写错前缀会打到旧系统"}
+{"file": ".trellis/spec/backend/meal-order-guidelines.md", "reason": "订单状态枚举与「有效统计仅 STATUS_ACTIVE」口径是全部 4 个汇总视图的统计依据"}
+{"file": ".trellis/spec/backend/authentication-and-session.md", "reason": "汇总全部端点挂 AdminMiddleware;管理员判定 branch===1 || is_admin===1"}
+{"file": ".trellis/spec/backend/environment-and-verification.md", "reason": "Windows 编辑、Vagrant VM 运行;cs-fixer/psalm/curl 冒烟全部在 VM 内执行"}
+{"file": ".trellis/spec/frontend/ui-guidelines.md", "reason": "新页面 summary.js 须遵循页面壳、设计 token、响应式(移动端表格转卡片)与资源交付规范"}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="stylesheet" href="../../../public/static/app/app.css">
+  <style>
+    body { min-height: 100vh; }
+    .visual-check-gap { height: 28px; }
+    .el-tag { display: inline-flex; min-height: 24px; padding: 0 8px; align-items: center; border-radius: 999px; background: #eff9f3; color: var(--success); font-size: 12px; }
+    .el-button { display: inline-flex; min-height: 38px; padding: 8px 15px; align-items: center; justify-content: center; border: 1px solid var(--border); background: #fff; color: var(--text); }
+    .el-button--primary { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .el-button--danger { color: var(--danger); border-color: #f3c3c3; }
+    .el-input, .el-select, .el-date-editor, .el-segmented { min-height: 38px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 11px; background: #fff; color: var(--text-secondary); }
+    .el-table { background: #fff; border-radius: 12px; overflow: hidden; }
+    .el-table table { width: 100%; border-collapse: collapse; }
+    .el-table th, .el-table td { padding: 12px; border-bottom: 1px solid var(--border-soft); text-align: left; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <main class="app-main ordering-workspace">
+    <div class="ordering-week-tabs">
+      <button class="active" type="button"><strong>本周</strong><span>07-20 - 07-26</span></button>
+      <button type="button"><strong>下周</strong><span>07-27 - 08-02</span></button>
+      <button type="button"><strong>下下周</strong><span>08-03 - 08-09</span></button>
+    </div>
+    <section class="ordering-board">
+      <article class="ordering-day-card">
+        <header><div><strong>周一</strong><span>7月20日</span></div><span>2 个餐次</span></header>
+        <button class="ordering-meal-row selected" type="button"><div class="meal-row-main"><strong>午餐</strong><span>2 家供应商可选</span></div><div class="meal-row-state"><span class="el-tag">可点餐</span></div></button>
+        <button class="ordering-meal-row" type="button"><div class="meal-row-main"><strong>晚餐</strong><span>一号供应商</span></div><div class="meal-row-state"><span class="el-tag">已点餐</span></div></button>
+      </article>
+      <article class="ordering-day-card">
+        <header><div><strong>周二</strong><span>7月21日</span></div><span>1 个餐次</span></header>
+        <button class="ordering-meal-row" type="button"><div class="meal-row-main"><strong>午餐</strong><span>三号供应商</span></div><div class="meal-row-state"><span class="el-tag">可点餐</span></div></button>
+      </article>
+    </section>
+    <section class="page-card ordering-editor">
+      <div class="ordering-editor-head"><div><span>2026-07-20 · 午餐</span><h2>选择供应商与菜品</h2></div><span class="el-tag">已点餐</span></div>
+      <div class="supplier-choice">
+        <button class="active" type="button"><strong>一号供应商</strong><span>主菜 N 选 1 + 1 荤 + 1 素</span><small>截止 07-20 10:30</small></button>
+        <button type="button"><strong>二号供应商</strong><span>任选 1 荤 + 1 素</span><small>截止 07-20 10:30 <b>· 已截止</b></small></button>
+      </div>
+      <div class="quota-line"><span>主菜 N 选 1 + 1 荤 + 1 素</span><strong>主菜 0/1 · 荤菜 0/1 · 素菜 0/1</strong></div>
+      <div class="dish-groups">
+        <section><h3>主菜</h3><div class="dish-grid"><button type="button"><span class="dish-check"></span><strong>红烧牛肉</strong></button><button type="button"><span class="dish-check"></span><strong>宫保鸡丁</strong></button></div></section>
+        <section><h3>荤菜</h3><div class="dish-grid"><button type="button"><span class="dish-check"></span><strong>青椒肉丝</strong><small>微辣</small></button></div></section>
+      </div>
+      <div class="ordering-actions"><button class="el-button el-button--danger" type="button">取消本餐</button><div class="spacer"></div><span>截止 07-20 10:30</span><button class="el-button el-button--primary" type="button">保存修改</button></div>
+    </section>
+  </main>
+  <div class="ordering-mobile-confirm"><div><span>07-20 午餐</span><strong>主菜 0/1 · 荤菜 0/1 · 素菜 0/1</strong></div><button class="el-button el-button--primary" type="button">确认</button></div>
+
+  <div class="visual-check-gap"></div>
+
+  <main class="app-main orders-workspace">
+    <div class="page-heading orders-heading"><div><h1 class="page-title">大家的点餐记录</h1><p>查看大家的点餐情况，便于协调用餐</p></div><button class="el-button el-button--primary" type="button">去点餐</button></div>
+    <section class="page-card filter-card order-filter-card">
+      <div class="toolbar-filters">
+        <div class="el-segmented">我的记录 / 全部记录</div>
+        <div class="el-input order-keyword-filter">搜索餐次或用户名</div>
+        <div class="el-select">全部分部</div>
+        <div class="el-date-editor">开始日期 - 结束日期</div>
+        <div class="el-select">全部餐次</div>
+        <div class="el-select">全部供应商</div>
+        <div class="el-select">全部状态</div>
+        <button class="el-button el-button--primary" type="button">筛选</button>
+        <button class="el-button" type="button">重置</button>
+      </div>
+    </section>
+    <section class="page-card table-card order-table-card">
+      <div class="table-card-head"><strong>点餐记录</strong><span>共 2 条</span></div>
+      <div class="el-table desktop-table"><table><thead><tr><th>人员</th><th>分部</th><th>日期</th><th>餐次</th><th>供应商</th><th>已选菜品</th><th>状态</th><th>更新时间</th><th>操作</th></tr></thead><tbody><tr><td>测试用户</td><td>技术</td><td>2026-07-20</td><td>午餐</td><td>一号供应商</td><td>红烧牛肉、青椒肉丝、清炒时蔬</td><td><span class="el-tag">已点餐</span></td><td>2026-07-20 09:30:00</td><td><button class="el-button" type="button">历史</button></td></tr></tbody></table></div>
+      <div class="mobile-cards order-mobile-cards"><article class="order-record-card"><header><div><strong>测试用户</strong><span>技术</span></div><span class="el-tag">已点餐</span></header><div class="order-record-meta"><span>2026-07-20</span><span>午餐</span><span>一号供应商</span></div><p>很长很长的菜品名称用于测试移动端换行不会撑破容器</p><small>更新于 2026-07-20 09:30:00</small></article></div>
+      <div class="pagination-bar">total, prev, pager, next</div>
+    </section>
+  </main>
+  <script>
+    window.addEventListener('load', () => {
+      const doc = document.documentElement;
+      const pre = document.createElement('pre');
+      pre.id = 'metrics';
+      pre.textContent = JSON.stringify({ scrollWidth: doc.scrollWidth, clientWidth: doc.clientWidth, hasOverflow: doc.scrollWidth > doc.clientWidth });
+      document.body.appendChild(pre);
+    });
+  </script>
+</body>
+</html>

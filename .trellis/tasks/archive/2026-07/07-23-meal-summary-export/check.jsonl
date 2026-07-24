@@ -1,0 +1,5 @@
+{"file": ".trellis/spec/backend/meal-order-guidelines.md", "reason": "逐视图核对统计口径:仅 ACTIVE 计数、历史行不因用户禁用消失、状态名标注正确"}
+{"file": ".trellis/spec/backend/database-guidelines.md", "reason": "检查 SQL 全部参数化、全部使用 {{%oa_...}} 前缀模板、无 N+1"}
+{"file": ".trellis/spec/backend/environment-and-verification.md", "reason": "检查命令须按 VM 拓扑执行:php-cs-fixer、psalm、curl 冒烟均在 Vagrant VM 内"}
+{"file": ".trellis/spec/frontend/ui-guidelines.md", "reason": "检查 2560/1440/768/390 视口无横向溢出、移动端卡片化、复用既有样式 token"}
+{"file": ".trellis/spec/frontend/index.md", "reason": "前端质量检查清单:node --check、底部导航不遮挡、API payload 与权限不回归"}

@@ -29,7 +29,12 @@ c3.php
 .env
 
 .claude
-.trellis
+
+# Trellis:spec、任务归档、工作日志入库;本地态由 .trellis/.gitignore 忽略,以下为其未覆盖的运行时路径
+.trellis/.template-hashes.json
+.trellis/worktrees/
+.trellis/.cache/
+.trellis/workspace/*/chrome-test-profile/
 
 # temp UI-verification artifacts (headless chrome profiles / screenshots)
 .tmp-*/
