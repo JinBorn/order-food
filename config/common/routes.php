@@ -6,6 +6,7 @@ use App\Shared\Http\ApiExceptionMiddleware;
 use App\Web;
 use App\Web\Shared\Middleware\AdminMiddleware;
 use App\Web\Shared\Middleware\AuthMiddleware;
+use App\Web\Shared\Middleware\OperationLogMiddleware;
 use Yiisoft\Router\Group;
 use Yiisoft\Router\Route;
 
@@ -40,10 +41,15 @@ return [
     Route::get('/summary')
         ->action(Web\Page\SummaryPageAction::class)
         ->name('page.summary'),
+    Route::get('/logs')
+        ->action(Web\Page\LogsPageAction::class)
+        ->name('page.logs'),
 
-    // API 分组：统一异常处理（转 JSON + 日志）包裹全部接口。
+    // API 分组：统一异常处理（转 JSON + 日志）包裹全部接口；
+    // 操作日志中间件位于其内侧（先声明者在外层）：异常先被记录、再由外层转统一 JSON。
     Group::create('/api')
         ->middleware(ApiExceptionMiddleware::class)
+        ->middleware(OperationLogMiddleware::class)
         ->routes(
             // 认证相关。
             Route::post('/auth/login')
@@ -209,5 +215,11 @@ return [
                 ->middleware(AdminMiddleware::class)
                 ->action(Web\MealSummary\ExportAction::class)
                 ->name('api.meal-summary.export'),
+
+            // 操作日志查询（需管理员；GET 请求本身不产生日志记录）。
+            Route::get('/operation-logs')
+                ->middleware(AdminMiddleware::class)
+                ->action(Web\OperationLog\ListAction::class)
+                ->name('api.operation-logs.list'),
         ),
 ];

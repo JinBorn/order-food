@@ -1,0 +1,5 @@
+{"file": ".trellis/spec/backend/operation-log-guidelines.md", "reason": "若实现阶段已产生该 spec 草稿则按其核对;否则以 design.md 中间件契约为准核对异常重抛/写库不抛/脱敏/映射对账"}
+{"file": ".trellis/spec/backend/database-guidelines.md", "reason": "检查迁移中文注释、{{%oa_...}} 前缀、索引设计与参数化查询"}
+{"file": ".trellis/spec/backend/environment-and-verification.md", "reason": "检查命令按 VM 拓扑执行;迁移已实际执行且可回滚"}
+{"file": ".trellis/spec/frontend/ui-guidelines.md", "reason": "检查四视口响应式、移动端卡片化、复用既有样式 token 与交互模式"}
+{"file": ".trellis/spec/frontend/index.md", "reason": "前端质量清单:node --check、底部导航遮挡、API payload 与权限不回归"}

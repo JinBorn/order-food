@@ -1,0 +1,6 @@
+{"file": ".trellis/spec/backend/directory-structure.md", "reason": "新增 src/OperationLog 与 src/Web/OperationLog 模块,目录与命名遵循既有结构"}
+{"file": ".trellis/spec/backend/database-guidelines.md", "reason": "新迁移(中文注释、{{%oa_...}} 前缀、幂等建表)与手写参数化 SQL 约定"}
+{"file": ".trellis/spec/backend/authentication-and-session.md", "reason": "中间件经 AuthService 会话解析操作人;管理员判定与 AdminMiddleware 用法"}
+{"file": ".trellis/spec/backend/meal-order-guidelines.md", "reason": "e2e 造数要走点餐链路(publication/expected_revision 契约),日志需正确记录点餐动作"}
+{"file": ".trellis/spec/backend/environment-and-verification.md", "reason": "VM 内跑迁移/cs-fixer/psalm/curl;复杂命令写脚本文件执行"}
+{"file": ".trellis/spec/frontend/ui-guidelines.md", "reason": "logs.js 新页面须遵循页面壳、token、响应式(移动端表格转卡片)规范"}

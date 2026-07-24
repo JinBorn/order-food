@@ -60,6 +60,7 @@ final readonly class PageRenderer
                     'ordering' => $this->urlGenerator->generate('page.ordering'),
                     'orders' => $this->urlGenerator->generate('page.orders'),
                     'summary' => $this->urlGenerator->generate('page.summary'),
+                    'logs' => $this->urlGenerator->generate('page.logs'),
                 ],
             ],
             JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES,

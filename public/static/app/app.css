@@ -2022,6 +2022,133 @@ button {
   overflow-wrap: anywhere;
 }
 
+/* ---------- 操作日志 ---------- */
+.logs-table .el-table__cell {
+  vertical-align: middle;
+}
+
+.logs-result-message {
+  margin-top: 4px;
+  color: var(--danger);
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.logs-expand {
+  padding: 4px 18px 8px;
+}
+
+.logs-expand-message {
+  margin: 0 0 10px;
+  color: var(--danger);
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.logs-expand-label {
+  margin-bottom: 6px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.logs-expand-none {
+  margin: 0;
+  font-size: 13px;
+}
+
+.logs-params {
+  margin: 0;
+  padding: 12px 14px;
+  max-width: 100%;
+  color: #55463f;
+  background: var(--surface-soft);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  font-family: ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.logs-card {
+  padding: 15px 15px 13px;
+  background: var(--surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(92, 62, 45, 0.06);
+  cursor: pointer;
+}
+
+.logs-card + .logs-card {
+  margin-top: 11px;
+}
+
+.logs-card header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.logs-card header div {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.logs-card header span {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.logs-card-meta {
+  display: flex;
+  margin-top: 12px;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.logs-card-meta span {
+  max-width: 100%;
+  padding: 4px 8px;
+  color: #725f55;
+  background: var(--surface-soft);
+  border-radius: 8px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.logs-card-message {
+  margin: 10px 0 0;
+  color: var(--danger);
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.logs-card-detail {
+  margin-top: 10px;
+}
+
+.logs-card-detail small {
+  display: block;
+  margin-top: 8px;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.logs-card-hint {
+  display: block;
+  margin-top: 10px;
+  color: var(--text-light);
+  font-size: 12px;
+}
+
 /* ---------- 响应式 ---------- */
 @media (max-width: 1199px) {
   :root {
@@ -2563,7 +2690,8 @@ button {
     align-items: flex-start;
   }
 
-  .summary-filter .el-input {
+  .summary-filter .el-input,
+  .logs-filter .el-input {
     grid-column: 1 / -1;
   }
 

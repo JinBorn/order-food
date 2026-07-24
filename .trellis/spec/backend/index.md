@@ -21,6 +21,7 @@ This directory contains guidelines for backend development. Fill in each file wi
 | [Meal Menu Guidelines](./meal-menu-guidelines.md) | Menu edit-date policy and stable week projection contract | Filled |
 | [Meal Order Guidelines](./meal-order-guidelines.md) | Order state, immutable revisions, menu impact transactions, and sparse overview contract | Filled |
 | [Meal Summary Guidelines](./meal-summary-guidelines.md) | Admin summary views (dishes/detail/users/missing), ACTIVE-only statistics, CSV export contract | Filled |
+| [Operation Log Guidelines](./operation-log-guidelines.md) | Audit middleware contract: rethrow rule, actor resolution, masking, route-action mapping duty | Filled |
 | [Error Handling](./error-handling.md) | Error types, handling strategies | To fill |
 | [Quality Guidelines](./quality-guidelines.md) | Code standards, forbidden patterns | To fill |
 | [Logging Guidelines](./logging-guidelines.md) | Structured logging, log levels | To fill |
