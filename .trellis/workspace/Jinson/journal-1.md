@@ -132,3 +132,37 @@
 ### Next Steps
 
 - None - task complete
+
+
+## Session 5: 操作日志模块完成
+
+**Date**: 2026-07-25
+**Task**: 操作日志模块完成
+**Branch**: `main`
+
+### Summary
+
+新增操作日志模块:oa_operation_logs 表 + 组级 OperationLogMiddleware(挂 /api 异常中间件内侧)自动记录全部写操作与登录事件,GET 不记录;异常记录后重抛、写库失败静默;参数摘要脱敏;路由→中文动作映射 24 条对账;管理员查询页 /logs(近7天/模块/结果/关键字筛选+行展开)。验证:冒烟 6/6、e2e 33/33(脱敏/403/GET过滤/body流回归/RENAME表业务连续性)、四视口截图无溢出;spec 新增 operation-log-guidelines。另:将 .trellis 纳入版本管理(gitignore 细化)。截图新坑:系统代理开启时无头 Chrome 需加 --no-proxy-server,否则 503。
+
+### Main Changes
+
+- Detailed change bullets were not supplied; see the summary above.
+
+### Git Commits
+
+| Hash | Message |
+|------|---------|
+| `8ca4c88` | (see git log) |
+| `4491511` | (see git log) |
+
+### Testing
+
+- Validation was not recorded for this session.
+
+### Status
+
+[OK] **Completed**
+
+### Next Steps
+
+- None - task complete
