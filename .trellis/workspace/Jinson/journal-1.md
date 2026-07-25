@@ -166,3 +166,37 @@
 ### Next Steps
 
 - None - task complete
+
+
+## Session 6: 样式收尾+抽屉遮挡修复+导出审计增补
+
+**Date**: 2026-07-25
+**Task**: 样式收尾+抽屉遮挡修复+导出审计增补
+**Branch**: `main`
+
+### Summary
+
+三件事:1) 修复手机端「更多管理」抽屉被点餐确认条遮挡(根因 .app-shell z-index:100 层叠上下文困住壳内弹层,el-drawer 加 append-to-body 治本,390 视口 elementFromPoint 量测验证);2) 导出 CSV 纳入操作日志:新增 LOGGED_GET_ROUTES 白名单机制,导出记录 query 筛选条件摘要,spec 同步「新增导出类 GET 端点须登记白名单」;3) 07-21 样式任务验收收尾:员工壳两页(点餐/记录)×四视口 8 张截图全部 overflow=0,AC 全勾,任务归档。至此 CLAUDE.md 五大主功能全部完成且无遗留任务。
+
+### Main Changes
+
+- Detailed change bullets were not supplied; see the summary above.
+
+### Git Commits
+
+| Hash | Message |
+|------|---------|
+| `7101f0b` | (see git log) |
+| `0d1a834` | (see git log) |
+
+### Testing
+
+- Validation was not recorded for this session.
+
+### Status
+
+[OK] **Completed**
+
+### Next Steps
+
+- None - task complete
