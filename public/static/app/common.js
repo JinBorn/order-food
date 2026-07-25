@@ -234,7 +234,7 @@ window.App = (function () {
           </button>
         </nav>
 
-        <el-drawer v-model="moreVisible" title="更多管理" direction="btt" size="270px" class="mobile-more-drawer">
+        <el-drawer v-model="moreVisible" title="更多管理" direction="btt" size="270px" class="mobile-more-drawer" append-to-body>
           <div class="mobile-more-grid">
             <button type="button" @click="go(urls.summary)"><el-icon><Histogram /></el-icon><span>点餐汇总</span></button>
             <button type="button" @click="go(urls.logs)"><el-icon><Clock /></el-icon><span>操作日志</span></button>
