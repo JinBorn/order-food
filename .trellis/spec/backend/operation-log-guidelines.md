@@ -27,7 +27,7 @@ Table: oa_operation_logs       (no FKs; username/real_name/action stored as snap
 ## 3. Contracts
 
 - Middleware order in `config/common/routes.php`: `ApiExceptionMiddleware` is declared FIRST (outermost), `OperationLogMiddleware` SECOND (inner). Declared-first-runs-first; verified by smoke test (401 response is unified JSON AND a failure row exists).
-- Only non-GET/HEAD/OPTIONS requests are recorded. The log query API itself is GET and never produces rows.
+- Only non-GET/HEAD/OPTIONS requests are recorded, with ONE exception: data-export GET routes listed in `OperationLog::LOGGED_GET_ROUTES` (currently `api.meal-summary.export`) ARE recorded — exporting is data exfiltration and must be audited. For whitelisted GETs the params digest captures the QUERY string (view + filter range) instead of the body, through the same sanitize/truncate pipeline. When adding any new export-style GET endpoint, register it in `LOGGED_GET_ROUTES` plus both mapping tables. The log query API itself is GET, not whitelisted, and never produces rows.
 - Exception paths MUST rethrow: `catch AppException` → record(businessCode, message) → `throw $e`; `catch Throwable` → record(500) → `throw $e`. Swallowing breaks the unified JSON contract.
 - `LogRecorder` wraps its insert in try-catch and only `logger->error`s on failure — a broken/renamed log table must not fail business requests (verified in e2e by RENAME TABLE).
 - Actor resolution: `preUser` is read from session BEFORE handle (this is what makes logout attribution work); on success `preUser ?? currentUser()` re-reads so a successful login is attributed to the new user. Failed login rows have `user_id = NULL` and `username` = attempted name from body. Edge case (accepted): if logged-in user A posts login as B, the row is attributed to A (preUser wins).
@@ -55,6 +55,7 @@ Table: oa_operation_logs       (no FKs; username/real_name/action stored as snap
 - Bad: catching an exception in the middleware without rethrowing (turns every failure into a silent 200-with-log).
 - Bad: filtering GETs by route name instead of HTTP method (new read routes would get logged).
 - Bad: adding a write route without updating `ROUTE_ACTIONS` (page shows raw route names).
+- Bad: adding an export-style GET endpoint without registering it in `LOGGED_GET_ROUTES` (data leaves the system unaudited).
 
 ## 6. Tests Required
 

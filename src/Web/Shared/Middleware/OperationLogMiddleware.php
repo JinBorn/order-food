@@ -36,6 +36,8 @@ use function trim;
  *
  * 挂在 /api 组、ApiExceptionMiddleware 内侧：
  *  - 仅记录写方法（非 GET/HEAD/OPTIONS），日志查询接口为 GET 天然不产生记录；
+ *    例外：数据导出类 GET 路由（{@see OperationLog::LOGGED_GET_ROUTES}）属数据外流行为，
+ *    同样记录，参数摘要取 query 筛选条件；
  *  - 成功从 Response 记录；AppException 记业务码与消息后**原样重抛**（由外层转统一 JSON）；
  *    其他异常记 500 后**原样重抛**——吞异常会破坏统一 JSON 契约，属事故级错误；
  *  - 操作人经 AuthService 从会话解析（组级中间件不依赖路由级 attribute）：
@@ -65,13 +67,16 @@ final readonly class OperationLogMiddleware implements MiddlewareInterface
     public function process(ServerRequestInterface $request, RequestHandlerInterface $handler): ResponseInterface
     {
         $method = strtoupper($request->getMethod());
-        if (in_array($method, self::SKIP_METHODS, true)) {
+        $isReadonly = in_array($method, self::SKIP_METHODS, true);
+        // 只读请求默认放行；数据导出类 GET 白名单除外（组级中间件在路由匹配后执行，路由名可用）。
+        if ($isReadonly && !in_array($this->currentRoute->getName(), OperationLog::LOGGED_GET_ROUTES, true)) {
             return $handler->handle($request);
         }
 
         // handle 前解析操作人：登出后会话已清、必须先取；解析异常按未登录处理，不影响业务。
         $preUser = $this->resolveUser();
-        $params = $this->extractParams($request);
+        // 白名单 GET 无 body，摘要取 query（导出的筛选条件正是审计关注点）。
+        $params = $isReadonly ? $this->extractQueryParams($request) : $this->extractParams($request);
 
         try {
             $response = $handler->handle($request);
@@ -184,6 +189,22 @@ final readonly class OperationLogMiddleware implements MiddlewareInterface
             }
 
             return $this->sanitize($decoded);
+        } catch (Throwable) {
+            return null;
+        }
+    }
+
+    /**
+     * 读取 query 参数摘要（导出类 GET 白名单路由使用），复用同一套脱敏与截断。
+     *
+     * @return array<array-key, mixed>|null
+     */
+    private function extractQueryParams(ServerRequestInterface $request): ?array
+    {
+        try {
+            $query = $request->getQueryParams();
+
+            return $query === [] ? null : $this->sanitize($query);
         } catch (Throwable) {
             return null;
         }

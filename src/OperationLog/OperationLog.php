@@ -33,6 +33,7 @@ final class OperationLog
     public const MODULE_SUPPLIERS = 'suppliers';
     public const MODULE_MENUS = 'menus';
     public const MODULE_ORDERS = 'orders';
+    public const MODULE_SUMMARY = 'summary';
     public const MODULE_OTHER = 'other';
 
     /** 模块中文名映射。 */
@@ -43,8 +44,17 @@ final class OperationLog
         self::MODULE_SUPPLIERS => '供应商',
         self::MODULE_MENUS => '菜单',
         self::MODULE_ORDERS => '点餐',
+        self::MODULE_SUMMARY => '点餐汇总',
         self::MODULE_OTHER => '其他',
     ];
+
+    /**
+     * 需要记录的 GET 路由白名单（数据导出类端点）。
+     *
+     * 导出虽是只读请求，但属于数据外流行为，审计价值高（谁在何时按什么筛选条件导走了数据），
+     * 因此突破「GET 不记录」的默认口径。新增导出类 GET 端点必须同步登记此清单与两张映射表。
+     */
+    public const LOGGED_GET_ROUTES = ['api.meal-summary.export'];
 
     /** 参数摘要中需脱敏的键（值统一替换为 ***，全小写比较）。confirm_password 为本项目确认密码字段实名。 */
     public const SENSITIVE_KEYS = ['password', 'new_password', 'old_password', 'password_confirm', 'confirm_password'];
@@ -85,6 +95,8 @@ final class OperationLog
         // 点餐。
         'api.meal-orders.save' => '保存点餐',
         'api.meal-orders.cancel' => '取消点餐',
+        // 点餐汇总（GET 白名单,见 LOGGED_GET_ROUTES）。
+        'api.meal-summary.export' => '导出汇总 CSV',
     ];
 
     /** 路由名 → 模块（按路由名精确映射，未知归 other）。 */
@@ -113,6 +125,7 @@ final class OperationLog
         'api.meal-slots.serving' => self::MODULE_MENUS,
         'api.meal-orders.save' => self::MODULE_ORDERS,
         'api.meal-orders.cancel' => self::MODULE_ORDERS,
+        'api.meal-summary.export' => self::MODULE_SUMMARY,
     ];
 
     /**
